@@ -332,8 +332,8 @@ to get what the other already has.
 
 On the drawn side the work is to make parts more alike. The research center imec replaced two laboratory steps with
 [deposition and etching over a whole 300 mm wafer](https://arxiv.org/abs/2403.01312), closer to the way ordinary chips are wired. In its 2024
-paper 394 of 400 qubits on one wafer
-[worked](https://arxiv.org/abs/2403.01312). But working is not the same as matching: this is the process with the spread of 5 to
+paper [393 of 400 qubits on one wafer](https://doi.org/10.1038/s41586-024-07941-9)
+worked; the earlier [arXiv version](https://arxiv.org/abs/2403.01312) says 394. But working is not the same as matching: this is the process with the spread of 5 to
 7% from the start of this read. Imec traces
 [about half of the spread in resistance](https://arxiv.org/abs/2403.01312) to a trend from the center of the wafer to its edge.
 
