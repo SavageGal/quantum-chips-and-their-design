@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "A distance-3 surface code patch: which qubit touches which",
+ "picture": "../visuals/07-lesson-patch.svg",
+ "parts": [
+  {
+   "x": 16.4,
+   "y": 22.6,
+   "name": "Data qubit",
+   "text": "D1, just below and to the right of this point, is one of nine data qubits. Together they hold one protected state, the logical qubit. A corner like D1 has two couplers."
+  },
+  {
+   "x": 30,
+   "y": 32,
+   "name": "Check qubit with four neighbors",
+   "text": "The square P below this point touches D1, D2, D4 and D5. In every cycle it gives one result for the group, the parity: even or odd. It does not reveal the state of any single data qubit."
+  },
+  {
+   "x": 47.8,
+   "y": 12.9,
+   "name": "Check qubit at the edge",
+   "text": "At the border a check has only two neighbors, here D2 and D3. A distance-3 patch has four such checks, one on each side, and four checks with four neighbors. That makes eight."
+  },
+  {
+   "x": 47.8,
+   "y": 32,
+   "name": "Two kinds of check",
+   "text": "Yellow checks, marked B, watch for bit flips, which swap 0 and 1. Blue checks, marked P, watch for phase flips, which upset the timing between them. The two kinds alternate like the colors of a checkerboard."
+  },
+  {
+   "x": 38.9,
+   "y": 43.7,
+   "name": "Data qubit in the middle",
+   "text": "D5, below this point, touches two checks of each kind. It needs four couplers, the most in this patch. A bit flip on D5 changes both B checks beside it, and a phase flip changes both P checks. That pattern helps the decoder find the place."
+  },
+  {
+   "x": 52.2,
+   "y": 68.6,
+   "name": "Coupler",
+   "text": "Each dark line is a coupler between a check and a data qubit. There are 24, by the formula 4d(d - 1), a calculation made for these notes. All join nearest neighbors and none cross, so one plane of wiring is enough."
+  },
+  {
+   "x": 66.7,
+   "y": 82.9,
+   "name": "Room to grow",
+   "text": "A larger distance means a larger square. A patch needs 2d² - 1 qubits: 17 here, 97 at distance 7 and 1,457 at distance 27. Google’s distance-7 chip spends four more qubits on removing leakage, when a qubit leaves its two levels."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: materials, process and yield",
+ "questions": [
+  {
+   "question": "Ordinary chips fill the space between wires with glass. Why are qubits left facing vacuum instead?",
+   "choices": [
+    "Glass is too heavy for the wafer",
+    "Insulating layers shorten the qubit’s life",
+    "Glass conducts at low temperature"
+   ],
+   "answer": "Insulating layers shorten the qubit’s life",
+   "why": "Deposited insulators lose energy, so the qubit faces vacuum and bare crystal.",
+   "source": "https://arxiv.org/abs/1912.10942"
+  },
+  {
+   "question": "The crystal holds about 90% of the field energy. What often limits a flat qubit all the same?",
+   "choices": [
+    "Thin surface layers",
+    "The wire bonds",
+    "The color of the metal"
+   ],
+   "answer": "Thin surface layers",
+   "why": "They hold a small share of the energy, but their loss tangent is about 10⁻³ to 10⁻², against 10⁻⁷ or below for the crystal.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "question": "A junction will be trimmed with a laser. How should its resistance be made at first?",
+   "choices": [
+    "A little too high",
+    "Exactly on target",
+    "A little too low"
+   ],
+   "answer": "A little too low",
+   "why": "Laser heating can only raise the resistance.",
+   "source": "https://arxiv.org/abs/2009.00781"
+  },
+  {
+   "question": "How does imec shape the metal of its junctions on 300 mm wafers?",
+   "choices": [
+    "By evaporation at two angles, then lift-off",
+    "By sputtering over the whole wafer, then plasma etching",
+    "By pressing indium onto the wafer"
+   ],
+   "answer": "By sputtering over the whole wafer, then plasma etching",
+   "why": "Two angles and lift-off are the laboratory method. imec’s way is close to how ordinary chip wiring is made.",
+   "source": "https://arxiv.org/abs/2403.01312"
+  },
+  {
+   "question": "All qubits of a chip come out a little low by the same amount. What suffers least?",
+   "choices": [
+    "The gaps between neighbors",
+    "The match to the designed frequencies",
+    "The accuracy of the prediction"
+   ],
+   "answer": "The gaps between neighbors",
+   "why": "A small shared shift leaves the differences nearly as they were, and two-qubit gates depend on those.",
+   "source": "https://arxiv.org/abs/2407.06425"
+  },
+  {
+   "question": "Two chips are joined face to face. Why does the distance between them matter to the qubit?",
+   "choices": [
+    "It sets the thickness of the junction’s oxide",
+    "It sets how pure the silicon is",
+    "It changes the qubit’s capacitance"
+   ],
+   "answer": "It changes the qubit’s capacitance",
+   "why": "In one simulated design, 1 µm of gap changed the capacitance by 2.6%.",
+   "source": "https://arxiv.org/abs/2112.02717"
+  },
+  {
+   "question": "Intel reports a yield of 99.8%. What does it count?",
+   "choices": [
+    "Qubits that reached a stated gate fidelity",
+    "Dots that could be formed at 1.6 K",
+    "Finished processors that were sold"
+   ],
+   "answer": "Dots that could be formed at 1.6 K",
+   "why": "The figure is 3,703 of 3,712 dots on one wafer, without the outermost ring of dies. A dot that forms is not yet a qubit.",
+   "source": "https://arxiv.org/abs/2307.04812"
+  }
+ ]
+}

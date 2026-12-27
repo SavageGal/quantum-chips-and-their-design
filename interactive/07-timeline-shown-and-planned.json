@@ -1,0 +1,82 @@
+{
+ "kind": "timeline",
+ "title": "From a proof to the first tests, 2009 to 2026, and then the plans to 2029",
+ "events": [
+  {
+   "date": "2009",
+   "title": "A proof sets the price of short wires",
+   "text": "If checks reach only nearby qubits on a plane, the number of logical qubits times the square of the distance can grow no faster than the number of qubits. The surface code already reaches that scaling. To do much better, some couplers must be long.",
+   "picture": "../visuals/07-lesson-reach.svg",
+   "source": "https://arxiv.org/abs/0909.5200"
+  },
+  {
+   "date": "2012",
+   "title": "The surface code as a list of demands",
+   "text": "A paper for engineers names them: gates between nearest neighbors only, a threshold of 0.57% error for each step with 99.9% fidelity or better as a sensible target, cycles of about 200 ns, and ordinary logic much faster than the qubits.",
+   "source": "https://arxiv.org/abs/1208.0928"
+  },
+  {
+   "date": "2024",
+   "title": "Atoms: a logical gate in one motion",
+   "text": "Harvard and partners interleaved two blocks of atoms and joined them with one laser pulse. The error of the pair fell from distance 3 to 7, if both blocks were decoded together. Preparation was not fault-tolerant beyond distance 3, and readout followed directly. Reviewed, in Nature. The experiment dates from 2023.",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "date": "2025",
+   "title": "Superconductors: larger patches store better",
+   "text": "Google reports a gain of 2.14 for each step of two in distance, up to distance 7, on its own chip. This is storage, not computing. Reviewed, in Nature. A group at USTC in China has shown the same effect, with a smaller factor.",
+   "picture": "../visuals/07-lesson-patch.svg",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "date": "2025",
+   "title": "Cat qubits in a line",
+   "text": "Amazon reports 1.65% logical error per cycle with five cat qubits at the best settings, against 1.75% on average with three. Reviewed, in Nature. No independent repeat was found.",
+   "source": "https://arxiv.org/abs/2409.13025"
+  },
+  {
+   "date": "2026",
+   "title": "Atoms: larger codes store better",
+   "text": "Harvard and partners found distance 5 to be 2.14 times better than distance 3, over four rounds of checks. Reviewed, in Nature. Repeated in part: Atom Computing saw 1.30 at four cycles in another code, in a preprint, and urges care in extrapolating it.",
+   "source": "https://arxiv.org/abs/2506.20661"
+  },
+  {
+   "date": "May 2026",
+   "title": "A decoder answers within the cycle",
+   "text": "A group in Shenzhen reports a whole loop of 550 ns at distance 3, with 124 ns of it for decoding, inside a cycle of 1.25 µs. The decoder is an FPGA in the control system. A preprint.",
+   "picture": "../visuals/07-lesson-backlog.svg",
+   "source": "https://arxiv.org/abs/2605.04892"
+  },
+  {
+   "date": "October 2026",
+   "title": "Ions: storage and logical gates gain",
+   "text": "Quantinuum claims a gain of about 12 for each step in storage, though distance 7 rests on 3 failures. For two-qubit logical gates it claims about 9 from distance 3 to 5. All decoding was done afterwards. A preprint.",
+   "source": "https://arxiv.org/abs/2610.24077"
+  },
+  {
+   "date": "December 2026",
+   "title": "Superconductors: a full set of Clifford gates",
+   "text": "USTC and Tsinghua ran the set, the easier logical gates, by lattice surgery, and discarded no runs. Their CNOT, which flips one qubit if another is 1, reached a fidelity of only 0.643. Posted in July, published in Science in December.",
+   "picture": "../visuals/07-lesson-surgery.svg",
+   "source": "https://arxiv.org/abs/2607.01473"
+  },
+  {
+   "date": "Plan for 2026",
+   "title": "IBM: Kookaburra",
+   "text": "A plan, not a result: one module with memory and logic. IBM’s page, last updated in March, still marked its goals as in progress. No published result was found as of 26 December 2026.",
+   "source": "https://www.ibm.com/roadmaps/quantum/2026/"
+  },
+  {
+   "date": "Plan for 2027 and 2028",
+   "title": "IBM: linked modules",
+   "text": "A plan, not a result: Cockatoo, with two entangled modules, in 2027. Several modules with magic states, which supply the gates that the code lacks, are to follow in 2028.",
+   "source": "https://www.ibm.com/roadmaps/quantum/2028/"
+  },
+  {
+   "date": "Plan for 2029",
+   "title": "IBM: Starling",
+   "text": "A plan, not a result: 200 logical qubits and 100 million operations. In November 2026 IBM said that the modular processors had been redesigned, and that Starling’s main architecture had not changed.",
+   "source": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "A qubit chip and a wiring chip, joined face to face and cut open from the side",
+ "picture": "../visuals/04-lesson-flip-chip.svg",
+ "parts": [
+  {
+   "x": 27.8,
+   "y": 23.6,
+   "name": "Substrate",
+   "text": "The crystal that carries the metal, silicon or sapphire. In a flat design it holds about 90% of the field energy, but loses little of it: its loss tangent is about 10⁻⁷ or below."
+  },
+  {
+   "x": 37.8,
+   "y": 45.4,
+   "name": "Surface layer",
+   "text": "The thin blue line above this point. Layers a few nanometers thick hold only a small share of the energy. Their loss tangent is about 10⁻³ to 10⁻², so they often limit the qubit."
+  },
+  {
+   "x": 65,
+   "y": 37.4,
+   "name": "Capacitor pad",
+   "text": "Base metal such as tantalum, niobium or aluminum. A larger capacitor puts a smaller share of the energy into the surface layers."
+  },
+  {
+   "x": 53.3,
+   "y": 46,
+   "name": "Junction",
+   "text": "The overlap above this point: metal, a thin oxide, metal. The barrier is only one to a few nanometers thick. Resistance rises exponentially with that thickness, so tiny differences matter."
+  },
+  {
+   "x": 66.1,
+   "y": 50,
+   "name": "Gap",
+   "text": "The facing metal is part of the qubit’s capacitance. In a Chalmers and VTT study, simulation gave a change of 2.6% in capacitance for 1 µm of gap. Over 17 modules the gap was 7.8 ± 0.8 µm."
+  },
+  {
+   "x": 16.7,
+   "y": 47.1,
+   "name": "Indium bump",
+   "text": "Joins the chips, like a solder ball but pressed at room temperature. Indium is soft and superconducts when cold. A good joint is not automatic: one Fraunhofer process, a preprint, kept about 20 Ω at 10 mK along the tested path."
+  },
+  {
+   "x": 83.3,
+   "y": 60.9,
+   "name": "Diffusion barrier",
+   "text": "Keeps indium and aluminum apart, because they form an alloy. Chalmers and VTT used niobium nitride. Their chain of 1,200 bump pairs had no measurable resistance below about 1.2 K."
+  },
+  {
+   "x": 69.4,
+   "y": 77.1,
+   "name": "Through-silicon via",
+   "text": "Carries a signal through a chip. MIT Lincoln Laboratory made slots of 10 by 20 µm, 200 µm deep, lined with titanium nitride. Its four test qubits averaged 12.5 µs, similar to others of their design without vias. They were flux qubits meant for annealing, so this does not show that vias are safe for lifetimes of 100 µs or more."
+  }
+ ]
+}

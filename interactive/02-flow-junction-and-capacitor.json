@@ -1,0 +1,72 @@
+{
+ "kind": "flow",
+ "title": "From a wanted frequency to a junction and a capacitor",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Write down the wanted frequency and level spacing",
+   "text": "The level spacing that matters is the anharmonicity: the difference between the second energy step and the first. It keeps a signal for the first step from driving the second.",
+   "picture": "../visuals/02-lesson-unequal-steps.svg",
+   "next": [{"to": "b"}]
+  },
+  {
+   "id": "b",
+   "title": "Choose the capacitance from the spacing",
+   "text": "To first order, the anharmonicity is minus the charging energy, E_C. More capacitance means a smaller E_C. In the example, 0.25 GHz gives 77.5 fF in total.",
+   "next": [{"to": "c"}]
+  },
+  {
+   "id": "c",
+   "title": "Choose the junction from the frequency",
+   "text": "The frequency is about √(8 × E_J × E_C) − E_C. The Josephson energy, E_J, rises with the critical current. In the example, 15 GHz gives 30.2 nA and a frequency near 5.2 GHz.",
+   "next": [{"to": "d"}]
+  },
+  {
+   "id": "d",
+   "title": "Is E_J large enough beside E_C?",
+   "text": "The ratio decides how much stray charge disturbs the qubit. Typical ratios are about 20 to 80, and one guide asks for 50 or more. The example has 60.",
+   "next": [{"to": "e", "label": "No"}, {"to": "f", "label": "Yes"}]
+  },
+  {
+   "id": "e",
+   "title": "Enlarge the capacitor",
+   "text": "E_C falls and the ratio rises. Sensitivity to charge drops exponentially, while the anharmonicity shrinks only slowly. The frequency moves too, so choose the junction again.",
+   "next": [{"to": "c"}]
+  },
+  {
+   "id": "f",
+   "title": "Solve the full equation by computer",
+   "text": "For the example this gives 5.214 GHz and an anharmonicity of −283 MHz. The simple formula gave −250 MHz, about 12% too small in size.",
+   "next": [{"to": "g"}]
+  },
+  {
+   "id": "g",
+   "title": "Are the frequency and the spacing right?",
+   "text": "The spacing must leave room for the planned pulse. The shorter the pulse, the wider its spectrum.",
+   "next": [{"to": "h", "label": "Spacing too small"}, {"to": "c", "label": "Only the frequency is off"}, {"to": "i", "label": "Both are right"}]
+  },
+  {
+   "id": "h",
+   "title": "Make the capacitor smaller",
+   "text": "E_C and the anharmonicity grow. The ratio falls, so the check for charge noise has to be passed again.",
+   "next": [{"to": "c"}]
+  },
+  {
+   "id": "i",
+   "title": "Can the factory make the junction closely enough?",
+   "text": "To keep the example within ±50 MHz, with all else perfect, E_J must be right to about ±1.8%. This is the lesson's own calculation.",
+   "next": [{"to": "j", "label": "No"}, {"to": "k", "label": "Yes"}]
+  },
+  {
+   "id": "j",
+   "title": "Add tuning, or leave spare room",
+   "text": "Two junctions in a loop let a magnetic field tune the frequency. The price is sensitivity to flux noise. The other way is spare frequency room between neighbors.",
+   "next": [{"to": "k"}]
+  },
+  {
+   "id": "k",
+   "title": "Hand over the two values",
+   "text": "In the example: 30.2 nA, and 77.5 fF in total. That total includes the junction and every coupling, so the capacitor that gets drawn is smaller."
+  }
+ ]
+}

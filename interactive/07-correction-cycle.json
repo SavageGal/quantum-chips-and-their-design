@@ -1,0 +1,122 @@
+{
+ "kind": "flow",
+ "title": "One correction cycle, and the two deadlines of the decoder",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Run the checks",
+   "text": "Every check qubit interacts with its two or four data qubits. The data qubits themselves are not looked at.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Read the check qubits",
+   "text": "One round of all checks is a cycle. The 2012 paper aimed at about 200 ns. Google reports 1.1 µs for its own chip.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Send the results to the decoder",
+   "text": "The results of a cycle are the syndrome. At distance 7 they are 48 bits, or 44 Mbit/s at 1.1 µs, by a calculation made for these notes with one bit for each check. Checks can be wrong too, so they are repeated.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Deadline 1: does the decoder keep up with the cycles?",
+   "text": "This is throughput. The time for each cycle stays the same at any distance, while the data grows with the square of the distance.",
+   "picture": "../visuals/07-lesson-backlog.svg",
+   "next": [
+    {
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "to": "f",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "A backlog builds up",
+   "text": "Unread checks pile up, and the computation can become exponentially slower. This decoder does not meet the specification."
+  },
+  {
+   "id": "f",
+   "title": "Deadline 2: does the next pulse depend on the answer?",
+   "text": "This is latency, the wait for one answer. Storage and many gates can go on without it. Some gates cannot.",
+   "next": [
+    {
+     "to": "g",
+     "label": "No"
+    },
+    {
+     "to": "h",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Note the error in software",
+   "text": "No repair pulse is needed. The software remembers the error and flips the sign of a later measurement.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Wait for the answer",
+   "text": "Google reports 63 µs on average at distance 5, without feedback into the circuit. A group in Shenzhen reports 550 ns for its whole loop at distance 3, in a preprint. A 2025 plan for breaking RSA encryption, also a preprint, assumes 10 µs.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Choose the next pulse",
+   "text": "The answer decides which pulse is sent. Google compares the inverse of this reaction time to the clock speed of a quantum computer.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Is the program finished?",
+   "text": "The checks go on for as long as the logical qubit has to be kept.",
+   "next": [
+    {
+     "to": "a",
+     "label": "No"
+    },
+    {
+     "to": "k",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Read the logical qubit",
+   "text": "The errors noted on the way are taken into account in the final result."
+  }
+ ]
+}

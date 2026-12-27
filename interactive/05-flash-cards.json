@@ -1,0 +1,92 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: ions, atoms, light and Majoranas",
+ "cards": [
+  {
+   "front": "Why does a trapped-ion qubit have no manufacturing tolerance?",
+   "back": "The qubit is the ion itself, and one ion of an isotope is exactly like the next. The electrodes around it still have tolerances.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "front": "Why does an ion trap need an rf field?",
+   "back": "Whatever pattern fixed voltages have, the ion can escape in some direction. The rf field pushes it, on average, toward a line where that field is zero.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "front": "Trap frequency",
+   "back": "How fast an ion swings if it is pushed, like a mass on a spring. A high trap frequency means that the ion is stiffly held.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2009.02398"
+  },
+  {
+   "front": "Why does the metal of a trap overhang its insulator?",
+   "back": "The oxide is cut back under each electrode. Metal from the atom source is then less likely to bridge neighboring electrodes.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "front": "Must an ion trap be cold?",
+   "back": "No. Cooling reduces the noise that shakes the ions, but going below 50 to 100 K adds comparatively little, says a 2019 review.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "front": "Does driving gates with a current remove the lasers?",
+   "back": "No. In the Oxford Ionics trap, reading, preparing and cooling the ions still need them. The gate also takes a current of about 0.7 A.",
+   "hint": "Ideas",
+   "picture": "../visuals/05-lesson-three-ways-in.svg",
+   "source": "https://arxiv.org/abs/2407.07694"
+  },
+  {
+   "front": "Optical tweezer",
+   "back": "A tightly focused laser beam that keeps one atom at its bright center. A panel of pixels can shape one laser beam into many such spots.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "front": "Rydberg blockade",
+   "back": "A laser can lift an atom to a state in which it strongly disturbs its neighbors. If two atoms are close enough, only one of them can be lifted. That makes the gate.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1009.2267"
+  },
+  {
+   "front": "Where does the laser power go in Caltech’s array?",
+   "back": "It starts with 130 W. 35 to 40 W is left at the objective. By a calculation made for these notes, the traps get about 17 W, or 13%.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2403.12021"
+  },
+  {
+   "front": "How can one photon be a qubit?",
+   "back": "It takes one of two paths: the upper guide stands for 0 and the lower guide for 1.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/quant-ph/0006088"
+  },
+  {
+   "front": "Why does a photonic design need fast switches?",
+   "back": "Sources and gates succeed only by chance, and detectors tell when one failed. Switches can then work around the failure.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2404.17570"
+  },
+  {
+   "front": "Parity, in a Majorana device",
+   "back": "Whether the number of electrons is even or odd. It holds the data. The energy gap between the two answers shrinks exponentially as the wire gets longer.",
+   "hint": "Words",
+   "picture": "../visuals/05-lesson-majorana-device.svg",
+   "source": "https://arxiv.org/abs/cond-mat/0010440"
+  },
+  {
+   "front": "Andreev states",
+   "back": "Ordinary low-energy states that can look much the same as Majorana states in a measurement. Disorder in the material can make them.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2401.09549"
+  },
+  {
+   "front": "What does passing Microsoft’s test mean?",
+   "back": "By the company’s own simulations, a device that passes has less than an 8% chance of being a false one, at 95% confidence. The paper itself calls the test indirect.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2207.02472"
+  }
+ ]
+}

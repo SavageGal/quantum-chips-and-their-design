@@ -1,0 +1,94 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: from idea to chip",
+ "cards": [
+  {
+   "front": "What did Feynman want from a quantum simulator when the simulated system doubles?",
+   "back": "No more than double the parts. An ordinary computer cannot offer that, because a quantum system has more variables than it can handle.",
+   "hint": "History",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "front": "Who was first to think of quantum computing?",
+   "back": "It depends on the question. In 1996 Peter Shor cautiously named Benioff for joining the two fields, and Feynman for suspecting extra computing power.",
+   "hint": "History",
+   "source": "https://arxiv.org/abs/quant-ph/9508027"
+  },
+  {
+   "front": "Why did factoring matter so much?",
+   "back": "The RSA cipher depends on its being hard. In 1994 Shor presented a quantum method whose work does not grow explosively with the length of the number.",
+   "hint": "History",
+   "source": "https://arxiv.org/abs/quant-ph/9508027"
+  },
+  {
+   "front": "Decoherence",
+   "back": "The loss of a quantum state to its surroundings.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/quant-ph/9508027"
+  },
+  {
+   "front": "Why did Shor call quantum computers “fundamentally analog-type devices”?",
+   "back": "A gate turns a state by an angle, and the angle is never exact.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/quant-ph/9605011"
+  },
+  {
+   "front": "Name DiVincenzo’s five requirements for computing.",
+   "back": "Well-understood qubits in growing numbers, a clean starting state, states that last, a universal set of gates, and measurement of one chosen qubit.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-requirements-machine.svg",
+   "source": "https://arxiv.org/abs/quant-ph/0002077"
+  },
+  {
+   "front": "Josephson junction",
+   "back": "Two superconductors with an insulator about 1 nm thick between them. The source is a preprint.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/cond-mat/0411174"
+  },
+  {
+   "front": "Why must a qubit’s energy levels be unevenly spaced?",
+   "back": "With even spacing, a pulse that drives one step would drive the others too. A junction spoils the even spacing.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-levels.svg",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "front": "What did the transmon trade away, and for what?",
+   "back": "It gave up some unevenness of its levels, called anharmonicity. In return, its sensitivity to charge fell exponentially.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-box-to-transmon.svg",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "front": "What limits the speed of a transmon’s gates?",
+   "back": "Its small anharmonicity. A pulse must be long enough to excite one step and not the next.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "front": "Rydberg state",
+   "back": "A highly excited state of an atom. Atoms in such states act on each other as electric dipoles. In 2000 this was proposed as a way to make neutral atoms interact.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/quant-ph/0004038"
+  },
+  {
+   "front": "What do most of Sycamore’s transmons do?",
+   "back": "By Google’s description, 88 of the 142 tune the links between qubits. Only 54 serve as qubits. The price is more cabling and more channels to drive.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-qubits-and-couplers.svg",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "front": "Why does a peak in conductance not prove a Majorana state?",
+   "back": "The state should cause such a peak, but disorder in the device can produce the same height. A preprint that re-examined withdrawn evidence says so.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2101.11456"
+  },
+  {
+   "front": "Why did computing with nuclear spins in a warm liquid lose ground?",
+   "back": "The liquid starts almost fully random. The trick that imitated a clean start was exponentially inefficient.",
+   "hint": "History",
+   "source": "https://arxiv.org/abs/1009.2267"
+  }
+ ]
+}

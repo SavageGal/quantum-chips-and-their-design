@@ -1,0 +1,74 @@
+{
+ "kind": "timeline",
+ "title": "The order of the work, from a bare wafer to a bonded chip. These are steps, not dates",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Clean the wafer",
+   "text": "The wafer is silicon of high resistivity. Hydrofluoric acid takes off the thin oxide that silicon grows by itself.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 2",
+   "title": "Add the base metal",
+   "text": "Tantalum is sputtered onto the hot wafer: atoms knocked out of a block of metal settle as a film. Many other groups use aluminum or niobium.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 3",
+   "title": "Cut the pattern",
+   "text": "Light prints the pattern and a chlorine etch removes the metal that is not wanted. This makes everything except the junctions.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 4",
+   "title": "Clean again",
+   "text": "Strong acid and an oxide etch clean the surfaces before the junctions are made.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 5",
+   "title": "Write the junction mask",
+   "text": "An electron beam draws the small junction shapes in resist, a polymer layer that serves as a stencil. Argon ions then clean the open places.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 6",
+   "title": "Metal, oxygen, metal",
+   "text": "20 nm of aluminum arrives at one angle. Oxygen is let in for 15 minutes and forms the barrier. Then 70 nm of aluminum arrives at another angle.",
+   "picture": "../visuals/04-lesson-two-angles.svg",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 7",
+   "title": "Lift off the rest",
+   "text": "The resist is dissolved, and the aluminum lying on it goes away with it. Of this aluminum, only the junctions stay.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "date": "Step 8",
+   "title": "Measure each junction warm",
+   "text": "At room temperature a junction acts as a resistor. Its resistance predicts the current it can carry when cold, so junctions can be graded before any cooling.",
+   "source": "https://arxiv.org/abs/2009.00781"
+  },
+  {
+   "date": "Step 9",
+   "title": "Trim, if the design needs it",
+   "text": "IBM heats single junctions with a laser. It reports that 349 of 390 came within 0.3% of their target resistance.",
+   "source": "https://arxiv.org/abs/2012.08475"
+  },
+  {
+   "date": "Step 10",
+   "title": "Join a second chip, if there is one",
+   "text": "Larger designs put qubits on one chip and wiring on another. Bumps of soft indium join them under pressure at room temperature, which spares the junctions.",
+   "picture": "../visuals/04-lesson-flip-chip.svg",
+   "source": "https://arxiv.org/abs/2112.02717"
+  },
+  {
+   "date": "Step 11",
+   "title": "Bond into the package",
+   "text": "Wire bonds connect the finished chip to its package. This is the last step of the Princeton process.",
+   "source": "https://arxiv.org/abs/2503.14798"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: layout, simulation and tools",
+ "questions": [
+  {
+   "question": "You need the capacitances between all separate pieces of metal. Which run gives them?",
+   "choices": [
+    "An electrostatic run",
+    "An eigenmode run",
+    "A driven run"
+   ],
+   "answer": "An electrostatic run",
+   "why": "An eigenmode run gives the frequencies at which the structure rings. A driven run gives S-parameters between ports.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "question": "The last refinement changed the result by less than 0.05%. What does the design review advise next?",
+   "choices": [
+    "Go back to a coarser mesh",
+    "Run at least one more pass",
+    "Order the masks at once"
+   ],
+   "answer": "Run at least one more pass",
+   "why": "Meeting the limit once is not enough by this working rule.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "question": "In IBM’s table for cross-resonance gates, what is the smallest gap allowed between the frequencies of two neighbors?",
+   "choices": [
+    "About 17 kHz",
+    "About 1.7 GHz",
+    "About 17 MHz"
+   ],
+   "answer": "About 17 MHz",
+   "why": "For neighbors, the limits mark where IBM’s model puts the gate error above about 1%.",
+   "source": "https://arxiv.org/abs/2009.00781"
+  },
+  {
+   "question": "Why are air bridges placed across a coplanar line?",
+   "choices": [
+    "To make the line longer",
+    "To keep both halves of the ground at the same voltage",
+    "To cool the center strip"
+   ],
+   "answer": "To keep both halves of the ground at the same voltage",
+   "why": "If the halves drift apart, a slotline mode can run along the gap and carry energy away.",
+   "source": "https://arxiv.org/abs/1310.2325"
+  },
+  {
+   "question": "Which values does simulation usually get closest to measurement?",
+   "choices": [
+    "Frequencies",
+    "Couplings",
+    "Linewidths"
+   ],
+   "answer": "Frequencies",
+   "why": "In a 2024 test from Southern California, resonator frequencies were 3.8% off, couplings 10.4% and linewidths 16.9%.",
+   "source": "https://arxiv.org/abs/2312.13483"
+  },
+  {
+   "question": "Palace agreed with two paid solvers to about 0.16% in frequency. What does that show?",
+   "choices": [
+    "That the chip will come out within 0.16%",
+    "That the solvers agree with one another",
+    "That no measurement is needed"
+   ],
+   "answer": "That the solvers agree with one another",
+   "why": "It says nothing about a real chip. In the same preprint, qubit frequencies were 6.0% from the measured ones.",
+   "source": "https://arxiv.org/abs/2511.01220"
+  },
+  {
+   "question": "What does the open tool KLayout do?",
+   "choices": [
+    "It reads, draws and scripts layouts",
+    "It solves Maxwell’s equations",
+    "It calculates a qubit’s energy levels"
+   ],
+   "answer": "It reads, draws and scripts layouts",
+   "why": "KLayout does not know what a qubit is and does not solve fields. Other tools do those jobs.",
+   "source": "https://pypi.org/project/klayout/"
+  }
+ ]
+}

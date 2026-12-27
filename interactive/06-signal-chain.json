@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "One signal’s way through the refrigerator, from the warm rack to the chip and back",
+ "picture": "../visuals/06-lesson-signal-chain.svg",
+ "parts": [
+  {
+   "x": 73.3,
+   "y": 17.3,
+   "name": "Rack at room temperature",
+   "text": "Fast converters make the pulses. A practical guide says commercial systems offer at least 0.5 to 1 gigasample per second and typically 16 bits, finer than good pulses need. The reply comes back here for more gain and is turned into numbers."
+  },
+  {
+   "x": 32.2,
+   "y": 35.7,
+   "name": "Attenuator at 4 K",
+   "text": "It weakens the pulse and, with it, the noise from the warm rack. It adds noise of its own temperature, so it has to be cold. By a calculation made for these notes, about 0.25 mW of heat stays here during a strong pulse."
+  },
+  {
+   "x": 32.2,
+   "y": 54.1,
+   "name": "Attenuator at 100 mK",
+   "text": "ETH Zurich spread 60 dB as 20, 20 and 20 dB. The guide’s usual wiring has none here. Without it, a calculation made for these notes leaves 0.29 photon of noise at the chip, with cable loss left out. With it, 0.004."
+  },
+  {
+   "x": 32.2,
+   "y": 70.1,
+   "name": "Attenuator at 20 mK",
+   "text": "The coldest one adds almost no noise. But its heat lands where the machine can remove least: 19 µW at 20 mK in ETH Zurich’s refrigerator. By a calculation made for these notes, about 25 nW stays here during a strong pulse."
+  },
+  {
+   "x": 32.2,
+   "y": 84.3,
+   "name": "Chip in its package",
+   "text": "The package keeps noise out, brings the lines in and takes heat away. In MIT’s design the chip hangs at least 3 mm from the metal above and below, because the qubit’s field drives small currents in normal metal nearby."
+  },
+  {
+   "x": 52.2,
+   "y": 84.3,
+   "name": "Circulators",
+   "text": "A circulator lets a signal pass one way and blocks about 20 dB the other way, for about 0.3 dB of loss. The usual path has two. They keep the amplifier’s noise off the chip. An attenuator would weaken the reply too."
+  },
+  {
+   "x": 75.6,
+   "y": 72.6,
+   "name": "Parametric amplifier",
+   "text": "The first amplifier, with about 20 dB of gain. A strong tone, the pump, feeds it instead of a direct supply. As in any receiver, the first stage sets the noise, and its gain hides the noise of the next one."
+  },
+  {
+   "x": 75.6,
+   "y": 36.9,
+   "name": "Transistor amplifier at 4 K",
+   "text": "A low-noise type called HEMT, with 30 to 40 dB of gain. One or two isolators, not drawn, sit before it. A good one has a noise temperature of about 2 K. Used as the first stage, it is generally too noisy to tell 0 from 1 in one try."
+  }
+ ]
+}

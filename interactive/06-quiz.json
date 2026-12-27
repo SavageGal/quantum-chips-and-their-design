@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: package, cryostat, control and calibration",
+ "questions": [
+  {
+   "question": "A chip carries 5 GHz qubits. Which silicon chip has its lowest resonance above the limit that the MIT authors advise?",
+   "choices": [
+    "10 by 10 mm",
+    "5 by 5 mm",
+    "20 by 5 mm"
+   ],
+   "answer": "5 by 5 mm",
+   "why": "It rings at 12.41 GHz, above twice the qubit’s frequency. The other two ring at 6.20 and 9.04 GHz.",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "question": "Why not put most of the attenuation on the coldest plate?",
+   "choices": [
+    "Attenuators stop working in the cold",
+    "The noise would become much worse",
+    "Its heat lands where little can be removed"
+   ],
+   "answer": "Its heat lands where little can be removed",
+   "why": "A colder attenuator works better, but its heat lands on the same plate. ETH Zurich’s coldest plate can remove only 19 µW at 20 mK.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "question": "Which part of the chain sets most of the noise added to the reply?",
+   "choices": [
+    "The first amplifier",
+    "The last amplifier",
+    "The converter in the rack"
+   ],
+   "answer": "The first amplifier",
+   "why": "Its gain lifts the signal above the noise of the later stages, as in any receiver.",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "question": "You sweep the power on a readout resonator, and its frequency shifts. What does that show?",
+   "choices": [
+    "The cable is broken",
+    "The refrigerator is too warm",
+    "A working qubit is attached"
+   ],
+   "answer": "A working qubit is attached",
+   "why": "This is an early step of bring-up, before the qubit’s own frequency is known.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "question": "One calibration step has just been redone. What must be checked again?",
+   "choices": [
+    "Every step of the machine",
+    "Only the steps that depend on it",
+    "Nothing until the next day"
+   ],
+   "answer": "Only the steps that depend on it",
+   "why": "Google’s dependency graph shows which results each step needs.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "question": "Randomized benchmarking gives a poor number for a gate. What does the method tell you about the cause?",
+   "choices": [
+    "Little",
+    "The exact cause",
+    "Which cable is at fault"
+   ],
+   "answer": "Little",
+   "why": "The method fits how the result decays as more random gates are run. That gives one number and says little about where the errors come from.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "question": "What happened to Google’s median readout error in 2019 when all qubits were read together?",
+   "choices": [
+    "It fell to zero",
+    "It stayed the same",
+    "It rose"
+   ],
+   "answer": "It rose",
+   "why": "From 0.97% to 1.8% for a 0, and from 4.5% to 5.1% for a 1. A part measured alone flatters the chip.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  }
+ ]
+}

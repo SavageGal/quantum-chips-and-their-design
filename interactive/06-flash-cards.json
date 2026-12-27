@@ -1,0 +1,99 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: package, cryostat, control and calibration",
+ "cards": [
+  {
+   "front": "What are the three jobs of a chip’s package?",
+   "back": "Keep outside noise away from the qubits, carry the control lines in and out, and take heat away.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "Mode of a package or chip",
+   "back": "A frequency at which a closed metal box, or the slab of silicon, rings. A qubit that couples to it leaks energy, even when the two are gigahertz apart.",
+   "hint": "Words",
+   "picture": "../visuals/06-lesson-chip-modes.svg",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "How high should the lowest modes of box and chip lie?",
+   "back": "Above twice the highest qubit frequency, the MIT authors advise. For a 5 GHz qubit that is 10 GHz.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "What can a network analyzer not tell you about a package?",
+   "back": "It cannot show accurately how strongly each mode couples to a qubit. It can also miss modes of the chip. It can find package modes before a chip is mounted.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "Mixing chamber",
+   "back": "The coldest plate of the refrigerator. In commercial machines it reaches about 10 mK.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "Why does an attenuator on a drive line have to be cold?",
+   "back": "It cuts the noise from above but adds noise of its own temperature.",
+   "hint": "Ideas",
+   "picture": "../visuals/06-lesson-noise-steps.svg",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Circulator",
+   "back": "A part that passes a signal one way and blocks about 20 dB the other way. It keeps amplifier noise off the chip.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Parametric amplifier",
+   "back": "The first amplifier after the chip, at the coldest plate, with about 20 dB of gain. A strong pump tone feeds it instead of a direct supply.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "How much noise must an amplifier add if it keeps both phases of a signal?",
+   "back": "At least half a photon.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "How much power does a cold controller made of ordinary transistors need?",
+   "back": "IBM measured 23 mW per qubit for its own chip at 4 K, in a test on real qubits.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2302.11538"
+  },
+  {
+   "front": "Rabi and Ramsey",
+   "back": "Rabi: vary one pulse to find the one that turns 0 into 1. Ramsey: two half pulses with a wait between, for the phase memory and the exact frequency.",
+   "hint": "Words",
+   "picture": "../visuals/06-lesson-three-tests.svg",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "How long did calibration take on Google’s 2019 processor?",
+   "back": "About 36 hours after the first cooling, and 4 hours a day after that, Google reported.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "front": "Randomized benchmarking",
+   "back": "Run random gates in growing numbers and fit how the result decays. It gives one number for quality and says little about the cause of errors.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "How do you measure unwanted coupling between two qubits?",
+   "back": "Measure one qubit’s frequency by Ramsey with its neighbor in 0, then with the neighbor in 1. The difference is the unwanted coupling.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "How does Quantinuum’s ion machine Helios save wires?",
+   "back": "Electrodes share voltages. The company reports 1,228 electrodes driven by 273 signals, for 98 ions.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2511.05465"
+  }
+ ]
+}

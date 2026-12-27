@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "A small piece of layout seen from above, compared with a microwave circuit board",
+ "picture": "../visuals/03-lesson-layout.svg",
+ "parts": [
+  {
+   "x": 44.4,
+   "y": 21.4,
+   "name": "Signal line",
+   "text": "A coplanar waveguide, or CPW: a center strip with ground on both sides, matched to the cables outside. A microwave board can carry the same structure, only larger. On the chip, remember that every such line cuts the ground in two."
+  },
+  {
+   "x": 74.4,
+   "y": 21.4,
+   "name": "Air bridge",
+   "text": "A small metal arch over a line. It joins the two halves of the ground. A board would use a via and a second layer. In a 2013 test each bridge added a loss of 1.2 × 10⁻⁸ to a resonator at single-photon power. A review therefore reports a compromise: bridges wherever possible, but few near qubits."
+  },
+  {
+   "x": 46.1,
+   "y": 40.7,
+   "name": "Resonator",
+   "text": "A CPW about 1 cm long for 5 GHz, folded to fit. Open at both ends, as drawn, it is a half-wave resonator. With one end shorted it is a quarter-wave one. A board has a printed stub or hairpin. The difference: this one stores single photons, so tiny losses matter."
+  },
+  {
+   "x": 41.7,
+   "y": 72.9,
+   "name": "Capacitor pads",
+   "text": "Two metal pads side by side form the qubit’s large capacitor. A board would have a chip capacitor or a patch. Here the stray field reaches the neighbors. IBM describes one planar capacitor of 500 by 320 µm, so such a qubit is about half a millimeter across."
+  },
+  {
+   "x": 50,
+   "y": 68.6,
+   "name": "Junction",
+   "text": "The small pink square below this point. A Josephson junction acts as the qubit’s inductor, where a board has a wound or printed part. Only its area is drawn, and the process sets the rest. IBM describes one of about 0.1 by 0.1 µm. The solver sees it as an inductor with a small capacitor."
+  },
+  {
+   "x": 84.4,
+   "y": 61.4,
+   "name": "Ground plane",
+   "text": "It must behave as one node, as on a board. Where a line is uneven or broken, the two halves of its ground can drift apart in voltage. A slotline mode, a stray wave along the gap, then carries energy away."
+  },
+  {
+   "x": 96.7,
+   "y": 84.3,
+   "name": "Edge of the chip",
+   "text": "Metal keeps a distance from the edge: 200 µm in one 2026 rule set, 100 µm in another design kit, says a preprint. The edge also matters for crosstalk, a signal that reaches the wrong place. In an MIT simulation of a 5 by 5 mm chip, grounding bonds between signal lines lowered it strongly."
+  }
+ ]
+}

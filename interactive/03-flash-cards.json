@@ -1,0 +1,93 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: layout, simulation and tools",
+ "cards": [
+  {
+   "front": "Coplanar waveguide (CPW)",
+   "back": "A line whose center strip has ground on both sides, in the same plane.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Field solver and mesh",
+   "back": "A field solver finds the fields around the drawn shapes. It cuts the space into small cells, the mesh, and solves Maxwell’s equations on them.",
+   "hint": "Words",
+   "picture": "../visuals/03-lesson-mesh.svg",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "front": "What do the three kinds of solver run give?",
+   "back": "Electrostatic: capacitances between pieces of metal. Eigenmode: the frequencies at which the structure rings, and how fast each dies away. Driven: S-parameters between ports.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "front": "How does the junction enter a field simulation?",
+   "back": "As an inductor with a small capacitor. The real junction is far too small, and too quantum, to be meshed as an object.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Which part of a junction does the layout decide?",
+   "back": "Only its area. The fabrication process sets the rest.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "front": "Kinetic inductance",
+   "back": "Extra inductance from the inertia of the electron pairs in a superconductor. In ordinary planar devices it is small but not negligible.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Energy participation",
+   "back": "The share of a mode’s inductive energy that sits in a junction. For one junction, the shares over all modes must add up to 1.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2010.00620"
+  },
+  {
+   "front": "Frequency collision",
+   "back": "A microwave tone meant for one transition also lands on another one nearby.",
+   "hint": "Words",
+   "picture": "../visuals/03-lesson-frequency-plan.svg",
+   "source": "https://arxiv.org/abs/2112.01634"
+  },
+  {
+   "front": "How does Google handle frequency planning with tunable qubits?",
+   "back": "In software, after the chip is made. Google reports choosing 177 frequencies for 68 qubits, and claims errors about 3.7 times lower than with no optimization.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2308.02321"
+  },
+  {
+   "front": "Slotline mode",
+   "back": "A stray wave along the gap of a line. It appears when the two halves of the ground are not at the same voltage, and it carries energy away.",
+   "hint": "Words",
+   "picture": "../visuals/03-lesson-ground-halves.svg",
+   "source": "https://arxiv.org/abs/1310.2325"
+  },
+  {
+   "front": "Why are air bridges better than wire bonds for tying the ground?",
+   "back": "Their inductance is far lower. A 1 mm bond has about 1 nH, and an air bridge about a hundredth of that.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1310.2325"
+  },
+  {
+   "front": "Why does the size of a silicon chip matter for stray modes?",
+   "back": "The substrate can ring as a block. By an ideal formula, a 10 by 10 mm chip has its first mode at 6.20 GHz, and a 5 by 5 mm chip at 12.41 GHz.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2012.01438"
+  },
+  {
+   "front": "What became of Qiskit Metal?",
+   "back": "It is now Quantum Metal, run by a community. The old package name still installs version 0.1.5 of June 2023, so check which one a tutorial uses. As of December 2026.",
+   "hint": "Ideas",
+   "source": "https://pypi.org/project/qiskit-metal/"
+  },
+  {
+   "front": "DRC and LVS for a quantum chip",
+   "back": "DRC checks widths, gaps and overlaps. LVS compares layout with schematic: how many junctions there are, and what each connects to. The source for LVS is a preprint.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2604.11379"
+  }
+ ]
+}

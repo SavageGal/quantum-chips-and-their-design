@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: ions, atoms, light and Majoranas",
+ "questions": [
+  {
+   "question": "A designer brings the ion closer to the chip and keeps the voltage. What happens?",
+   "choices": [
+    "It is held more stiffly, but heated far more by surface noise",
+    "It is held less stiffly, but heated less",
+    "Nothing changes"
+   ],
+   "answer": "It is held more stiffly, but heated far more by surface noise",
+   "why": "That is the main trade of the layout. By 2019 it had kept designers above a few tens of micrometers.",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "question": "How does Helios run 1,228 electrodes from only 273 signals?",
+   "choices": [
+    "Most electrodes are left unconnected",
+    "Some electrodes are wired in groups that repeat along the track",
+    "Each electrode has its own radio link"
+   ],
+   "answer": "Some electrodes are wired in groups that repeat along the track",
+   "why": "Groups of three repeat along the track, so many places share the same signals. The figures are Quantinuum’s own.",
+   "source": "https://arxiv.org/abs/2511.05465"
+  },
+  {
+   "question": "In the 2023 atom processor, what takes the longest?",
+   "choices": [
+    "The two-qubit gate",
+    "One move of the atoms",
+    "Taking the picture of a zone"
+   ],
+   "answer": "Taking the picture of a zone",
+   "why": "The picture takes 500 µs, a move roughly 200 µs and the gate 270 ns.",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "question": "Two waveforms move a whole grid of atoms. Which layout rule follows?",
+   "choices": [
+    "Rows and columns must keep their order",
+    "Only one atom may move at a time",
+    "All atoms must stay in one zone"
+   ],
+   "answer": "Rows and columns must keep their order",
+   "why": "One waveform serves x and one serves y. That saves channels, but rows cannot pass one another, and neither can columns.",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "question": "Why can an amplifier not make up for loss in a photonic chip?",
+   "choices": [
+    "Amplifiers do not fit on a wafer",
+    "Light has no power",
+    "An unknown quantum state cannot be copied"
+   ],
+   "answer": "An unknown quantum state cannot be copied",
+   "why": "A lost photon is a lost qubit. So every joint, switch and detector spends part of a fixed budget.",
+   "source": "https://github.com/SavageGal/microprocessors-and-microcontrollers/blob/main/detailed/09-quantum-chips.md"
+  },
+  {
+   "question": "What did Microsoft’s 2025 paper in Nature say about its own readings?",
+   "choices": [
+    "They prove that the states are topological",
+    "They fit a Majorana model, but more evidence is needed",
+    "They rule out Majorana states"
+   ],
+   "answer": "They fit a Majorana model, but more evidence is needed",
+   "why": "Ordinary Andreev states can look much the same in a measurement. The question was still open in December 2026.",
+   "source": "https://arxiv.org/abs/2401.09549"
+  },
+  {
+   "question": "Which of these was a plan, not a result, in its paper?",
+   "choices": [
+    "10,000 ion qubits on about 3.5 by 3.5 cm",
+    "An ion trap with seven zones",
+    "A two-qubit gate driven by a current in the trap"
+   ],
+   "answer": "10,000 ion qubits on about 3.5 by 3.5 cm",
+   "why": "Oxford Ionics had shown a trap with seven zones, probed one at a time. The large chip is its plan.",
+   "source": "https://arxiv.org/abs/2407.07694"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: materials, process and yield",
+ "cards": [
+  {
+   "front": "Two-level system",
+   "back": "A defect that can absorb the qubit’s energy. What these defects are, atom by atom, was still an open question in a 2019 review.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1705.01108"
+  },
+  {
+   "front": "Participation ratio",
+   "back": "The share of the electric field’s energy that sits in one material. Multiply it by the loss tangent to see how much that material costs.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Why does a larger capacitor lose less?",
+   "back": "The lossy surface layers get a smaller share of the field energy as the features grow.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "front": "Why is one lifetime figure never enough?",
+   "back": "Defects drift. In Princeton’s silicon qubits, the middle half of each qubit’s readings spanned 36% of its mean lifetime, on average.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2503.14798"
+  },
+  {
+   "front": "Dolan and Manhattan masks",
+   "back": "Two ways to shape a junction. Dolan hangs a bridge of resist over the gap. Manhattan uses two crossing trenches and no bridge.",
+   "hint": "Words",
+   "picture": "../visuals/04-lesson-two-angles.svg",
+   "source": "https://arxiv.org/abs/2106.05919"
+  },
+  {
+   "front": "Why is barrier thickness the dangerous value?",
+   "back": "Resistance rises exponentially with it. The oxide is also thicker over the boundaries between metal grains.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2106.05919"
+  },
+  {
+   "front": "Ambegaokar–Baratoff relation",
+   "back": "The formula that predicts a junction’s critical current when cold from its resistance at room temperature.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2009.00781"
+  },
+  {
+   "front": "Do junctions stay the same after they are made?",
+   "back": "No. Berkeley’s test junctions changed in resistance by 5.5% over about a month in air.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/1909.09165"
+  },
+  {
+   "front": "Overlap junction",
+   "back": "A junction made like ordinary chip wiring: metal over the whole wafer, then plasma etching. The lower metal meets air, so argon ions clean it before the oxide is grown.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2403.01312"
+  },
+  {
+   "front": "Flip chip",
+   "back": "Two chips joined face to face by bumps. For qubits the bumps are indium, which is soft, superconducts and bonds at room temperature.",
+   "hint": "Words",
+   "picture": "../visuals/04-lesson-flip-chip.svg",
+   "source": "https://arxiv.org/abs/2112.02717"
+  },
+  {
+   "front": "Quantum dot",
+   "back": "A pocket about 100 nm wide, shaped by voltages. In a spin qubit it holds one electron, and the electron’s spin stores the state.",
+   "hint": "Words",
+   "picture": "../visuals/04-lesson-spin-dots.svg",
+   "source": "https://arxiv.org/abs/2112.08863"
+  },
+  {
+   "front": "Virtual gates",
+   "back": "Corrected combinations of gate voltages. They are needed because each gate also affects its neighbors’ dots.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2112.08863"
+  },
+  {
+   "front": "Valley splitting",
+   "back": "The small energy between the lowest two of silicon’s similar electron states, called valleys. If it is too small, the spin is no longer a clean two-level system.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2112.08863"
+  },
+  {
+   "front": "Why purify the silicon?",
+   "back": "Natural silicon has about 5% of silicon-29. Its nuclei are magnetic and disturb the electron’s spin.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2112.08863"
+  },
+  {
+   "front": "Cryogenic wafer prober",
+   "back": "A tester that cools a whole wafer. Intel’s takes about two hours for 300 mm, to an electron temperature of 1.6 K. That is enough to count electrons, but it does not test qubits.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2307.04812"
+  }
+ ]
+}

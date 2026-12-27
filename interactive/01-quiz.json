@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: from idea to chip",
+ "questions": [
+  {
+   "question": "What did Benioff ask about a quantum computer in 1980?",
+   "choices": [
+    "Whether it could break the RSA cipher",
+    "Whether it has to lose energy",
+    "Whether it would be faster than an ordinary computer"
+   ],
+   "answer": "Whether it has to lose energy",
+   "why": "He treated a computation as a quantum process. Speed was not his question.",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "question": "By Preskill’s account, under which condition could a large quantum computer work, as theory stood at the end of 1996?",
+   "choices": [
+    "Errors are rare enough and seldom strike many qubits together",
+    "Every gate is perfectly exact",
+    "The machine has no more than a few qubits"
+   ],
+   "answer": "Errors are rare enough and seldom strike many qubits together",
+   "why": "Error-correcting codes can then keep up. Gates do not have to be perfect.",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "question": "What does DiVincenzo’s requirement of states that last compare?",
+   "choices": [
+    "The size of a qubit with the size of the chip",
+    "The number of qubits with the number of wires",
+    "The length of a gate with the time until a state is lost"
+   ],
+   "answer": "The length of a gate with the time until a state is lost",
+   "why": "One gate may take only a small fraction of the decoherence time.",
+   "source": "https://arxiv.org/abs/quant-ph/0002077"
+  },
+  {
+   "question": "What happens in a transmon when the ratio EJ/EC is raised?",
+   "choices": [
+    "Sensitivity to charge collapses, and the levels become a little more even",
+    "Sensitivity to charge grows, and the levels become less even",
+    "Neither of the two changes"
+   ],
+   "answer": "Sensitivity to charge collapses, and the levels become a little more even",
+   "why": "The first falls exponentially, the second only as a power of the ratio. That is the bargain of 2007.",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "question": "Why does Sycamore have more transmons than qubits?",
+   "choices": [
+    "The others are spare qubits for repairs",
+    "The others tune the links between qubits",
+    "The others amplify the readout"
+   ],
+   "answer": "The others tune the links between qubits",
+   "why": "By Google’s description, 54 of its 142 transmons serve as qubits, and 88 are couplers.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "question": "What became of the lead in speed that Google claimed for Sycamore in 2019?",
+   "choices": [
+    "It has grown every year since",
+    "It was never compared with ordinary computers",
+    "Ordinary graphics chips later did the task faster"
+   ],
+   "answer": "Ordinary graphics chips later did the task faster",
+   "why": "In 2024 a team with 1,432 graphics chips was seven times faster than Sycamore.",
+   "source": "https://arxiv.org/abs/2406.18889"
+  },
+  {
+   "question": "What did IBM and Stanford use as qubits when they factored 15 in 2001?",
+   "choices": [
+    "Nuclei in one kind of molecule, at room temperature",
+    "Five transmons in a refrigerator",
+    "Single photons on an optical table"
+   ],
+   "answer": "Nuclei in one kind of molecule, at room temperature",
+   "why": "Seven nuclei took part. The weakness of the method was its starting state, because a warm liquid is almost fully random.",
+   "source": "https://arxiv.org/abs/quant-ph/0112176"
+  }
+ ]
+}

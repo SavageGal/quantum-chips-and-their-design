@@ -1,0 +1,75 @@
+{
+ "kind": "flow",
+ "title": "One round of work in a neutral-atom machine. The steps are gathered from several experiments",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Offer an atom to each tweezer",
+   "text": "An optical tweezer is a tightly focused laser beam that keeps one atom at its bright center. A panel of pixels shapes one beam into many such spots.",
+   "next": [{"to": "b"}]
+  },
+  {
+   "id": "b",
+   "title": "Did the tweezer catch an atom?",
+   "text": "It does so only about half the time, says a preprint. A camera sees which atoms glow.",
+   "next": [
+    {"to": "d", "label": "Yes"},
+    {"to": "c", "label": "No"}
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Fill the empty place",
+   "text": "Long computations should need a store of spare atoms and a constant supply from it, the makers of the 2023 processor expected. A 2025 experiment kept more than 3,000 places filled for over two hours, but ran no two-qubit gates.",
+   "next": [{"to": "d"}]
+  },
+  {
+   "id": "d",
+   "title": "Wait in the storage zone",
+   "text": "Atoms must keep their state while others are moved and read. In another machine, at Caltech, atoms did so for 12.6 seconds, with weakened traps and regular correcting pulses.",
+   "picture": "../visuals/05-lesson-atom-zones.svg",
+   "next": [{"to": "e"}]
+  },
+  {
+   "id": "e",
+   "title": "Carry pairs to the gate zone",
+   "text": "Sound in crystals steers the light that carries the atoms. Two waveforms move a whole grid at once. Rows must keep their order, and so must columns. One move takes roughly 200 µs, without pick-up and set-down.",
+   "next": [{"to": "f"}]
+  },
+  {
+   "id": "f",
+   "title": "Light the whole zone",
+   "text": "A laser lifts atoms to a Rydberg state, in which an atom strongly disturbs its neighbors. In a close pair only one atom can be lifted, and that makes the gate. It takes 270 ns. A pair is 2 µm apart or less, and pairs keep at least 10 µm from one another.",
+   "next": [{"to": "g"}]
+  },
+  {
+   "id": "g",
+   "title": "Is another gate due before reading?",
+   "text": "New partners mean a new move. One move lasts as long as some 740 gates, by a calculation made for these notes.",
+   "next": [
+    {"to": "e", "label": "Yes"},
+    {"to": "h", "label": "No"}
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Read in the reading zone",
+   "text": "The atoms to be read are carried to their own zone. The camera then needs another 500 µs to take the picture.",
+   "next": [{"to": "i"}]
+  },
+  {
+   "id": "i",
+   "title": "Is an atom missing?",
+   "text": "No trap keeps its atom forever, the same preprint says.",
+   "next": [
+    {"to": "c", "label": "Yes"},
+    {"to": "j", "label": "No"}
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Ready for the next round",
+   "text": "The places are full, and the work can start again from storage."
+  }
+ ]
+}

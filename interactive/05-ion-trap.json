@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "The parts of an ion-trap chip, seen from above",
+ "picture": "../visuals/05-lesson-ion-trap.svg",
+ "parts": [
+  {
+   "x": 27.8,
+   "y": 43.9,
+   "name": "Rf rails",
+   "text": "Two long strips with a radio-frequency voltage. On average their field pushes an ion toward the line where the field is zero. A 2019 review gives 10 to 1,000 V at 10 to 100 MHz. Sandia’s manual of 2020, a preprint, gives about 150 V for safe long-term use of its own traps with thin gold."
+  },
+  {
+   "x": 34.7,
+   "y": 33.6,
+   "name": "Control electrodes",
+   "text": "Short segments with slowly changing voltages. They place the ions along the line, split groups and move them. Sandia’s central region has 22 inner pairs, 70 µm from one to the next, and 11 outer pairs at 140 µm. The drawing shows only one row on each side."
+  },
+  {
+   "x": 49.7,
+   "y": 49,
+   "name": "Ions",
+   "text": "Each ion is a qubit. In Sandia’s Phoenix trap it floats about 68 µm above the top metal. A lower ion is held more stiffly by the same voltage, but noise from the surface heats it far more."
+  },
+  {
+   "x": 38.9,
+   "y": 49,
+   "name": "Slot",
+   "text": "A long hole that lets a laser beam pass straight through the chip. It has a cost: carrying ions over the join between slotted and solid parts is hard, and charge builds up there more easily. Not every trap has a slot."
+  },
+  {
+   "x": 86.1,
+   "y": 23.6,
+   "name": "Laser beam",
+   "text": "An ion machine needs light of about five wavelengths, usually in beams that skim over the chip. Light that hits the surface can charge it. A focused beam widens again with distance, so the chip under it cannot be too long."
+  },
+  {
+   "x": 86.7,
+   "y": 81.1,
+   "name": "Connections to the package",
+   "text": "Pins are scarce here too. Sandia’s package has 100 signal connections, of which 94 carry control voltages. That is too few for every electrode, so some share one voltage, like the two joined in the drawing."
+  },
+  {
+   "x": 26,
+   "y": 80,
+   "name": "Capacitor to ground",
+   "text": "Decoupling, much as on a board. Rf leaks from the rails into the control electrodes. So each control channel has at least one 0.8 nF capacitor built into Sandia’s chip. At 50 MHz that is about 4 Ω, by a calculation made for these notes."
+  }
+ ]
+}

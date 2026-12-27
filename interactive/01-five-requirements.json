@@ -1,0 +1,43 @@
+{
+ "kind": "diagram",
+ "title": "The requirements of 2000, drawn as one imagined machine",
+ "picture": "../visuals/01-lesson-requirements-machine.svg",
+ "parts": [
+  {
+   "x": 67.2,
+   "y": 47.9,
+   "name": "Well-understood qubits, in growing numbers",
+   "text": "Each qubit’s properties must be known precisely, and it should seldom stray into levels above 0 and 1. A comparison from board design: a part with a full data sheet and tolerances."
+  },
+  {
+   "x": 50,
+   "y": 28.6,
+   "name": "A clean starting state",
+   "text": "The qubits must begin in a known state. Error correction also uses up freshly reset qubits all through the run. It is like a power-on reset that is needed again and again."
+  },
+  {
+   "x": 91.1,
+   "y": 16,
+   "name": "States that last",
+   "text": "A qubit loses its state to its surroundings, which is called decoherence. One gate may take only a small fraction of that time. With the codes known in 2000, the state had to last 10,000 to 100,000 times as long as a gate."
+  },
+  {
+   "x": 15.6,
+   "y": 40.7,
+   "name": "A universal set of gates",
+   "text": "A gate is one small operation on qubits. A universal set can build any quantum program, much as a small cell library can build any logic function. By the estimates of 2000, about one gate in 10,000 to 100,000 could go wrong at random. Later codes relaxed this."
+  },
+  {
+   "x": 15.6,
+   "y": 65,
+   "name": "Measuring one chosen qubit",
+   "text": "Reading one qubit must not disturb the rest. Then even an efficiency of 1% would do, given hundreds of repeats or copies. It is like one test point per net that does not load its neighbors."
+  },
+  {
+   "x": 15.6,
+   "y": 17.1,
+   "name": "Two more, for communication",
+   "text": "The list has two further requirements. They concern moving qubits from place to place, so they matter for communication, not for computing inside one machine."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "kind": "timeline",
+ "title": "The order of the work, from circuit values to mask data. These are steps, not dates",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Start from the circuit values",
+   "text": "A practical guide gives usual ranges for a transmon, a junction with a large capacitor across it: 6 to 16 nH and 50 to 125 fF. The worked example of these notes, with 10.9 nH and 77.5 fF, lies inside both.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 2",
+   "title": "Plan the frequencies",
+   "text": "Give neighboring qubits different frequencies, in a repeating pattern. IBM’s example for fixed-frequency qubits uses 5.00, 5.07 and 5.14 GHz.",
+   "picture": "../visuals/03-lesson-frequency-plan.svg",
+   "source": "https://arxiv.org/abs/2009.00781"
+  },
+  {
+   "date": "Step 3",
+   "title": "Reuse and resize known shapes",
+   "text": "A new device is almost never drawn from nothing, one design review says. Teams take parts of earlier devices, change their size and combine them.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 4",
+   "title": "Tie the ground together",
+   "text": "Each line splits the ground plane. Air bridges, which are small metal arches over a line, join the halves again. Each bridge also adds a little loss, so the number is a compromise.",
+   "picture": "../visuals/03-lesson-ground-halves.svg",
+   "source": "https://arxiv.org/abs/1310.2325"
+  },
+  {
+   "date": "Step 5",
+   "title": "Run the field solver",
+   "text": "The solver cuts the space into small cells and solves Maxwell’s equations on them. A large layout is better simulated in pieces. On a 16-core workstation a patch of 10 by 10 mm can take days.",
+   "picture": "../visuals/03-lesson-mesh.svg",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 6",
+   "title": "Turn the result into energy levels",
+   "text": "The solver gives classical numbers. A further method makes the quantum model from them. One such method asks what share of a mode’s inductive energy sits in each junction.",
+   "source": "https://arxiv.org/abs/2010.00620"
+  },
+  {
+   "date": "Step 7",
+   "title": "Compare with the targets",
+   "text": "If the values miss, change the shapes and run again. As a guide to what to expect, a Yale test of 2021 on 15 qubits agreed with measurement to 1% for frequencies and 5 to 10% for nonlinear terms. The junction energy had been adjusted by up to 10%.",
+   "picture": "../visuals/03-lesson-loop.svg",
+   "source": "https://arxiv.org/abs/2010.00620"
+  },
+  {
+   "date": "Step 8",
+   "title": "Correct for the process",
+   "text": "Etching changes the width of a feature. So it is drawn wider or narrower to make up for that, and the shape expected on the chip is simulated.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 9",
+   "title": "Check the rules (DRC)",
+   "text": "A design rule check looks at widths, gaps and overlaps, as for a circuit board. Each violation is repaired, or accepted with a reason.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 10",
+   "title": "Compare layout with schematic (LVS)",
+   "text": "For a quantum chip this asks how many junctions there are and what each one connects to. The ground plane is checked for breaks too, because a break allows stray waves. The source is a preprint of 2026.",
+   "source": "https://arxiv.org/abs/2604.11379"
+  },
+  {
+   "date": "Step 11",
+   "title": "Look for hidden resonances",
+   "text": "An IBM patent describes working out the length of each line from the drawing, and from that its frequency. It also describes a simulation of the lines to find resonances that nobody wanted.",
+   "source": "https://patents.google.com/patent/US10599805B2/en"
+  },
+  {
+   "date": "Step 12",
+   "title": "Prepare the mask data",
+   "text": "Open tools cover this end of the work least. For mature manufacturing files, the open tool Qiskit Metal is usually joined to tools from vendors such as Cadence or Siemens, says a 2026 preprint by the makers of a rival tool.",
+   "source": "https://arxiv.org/abs/2604.11379"
+  }
+ ]
+}

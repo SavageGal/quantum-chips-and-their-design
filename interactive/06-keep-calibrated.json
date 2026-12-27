@@ -1,0 +1,127 @@
+{
+ "kind": "flow",
+ "title": "How a machine keeps its own settings fresh",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Take the next step in the graph",
+   "text": "Each calibration is a node. Arrows show which results it needs. Take a step whose needs are met.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Is its last result still within its time limit?",
+   "text": "Each step has a time after which its result is no longer trusted.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Make a quick check",
+   "text": "The check takes only a little data. It comes before any full calibration.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is the setting still good?",
+   "text": "If it is, the full calibration can be skipped.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Run the full calibration",
+   "text": "Measure again and store the new setting. Google kept more than 100 settings for each qubit in 2019.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Does another step need this result?",
+   "text": "Only the steps that depend on it must be checked again. A build tool works in much the same way: it rebuilds only what changed.",
+   "picture": "../visuals/06-lesson-dependency.svg",
+   "next": [
+    {
+     "to": "c",
+     "label": "Yes, check that step"
+    },
+    {
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Are there steps left to look at?",
+   "text": "Go through the graph until every step has been looked at.",
+   "next": [
+    {
+     "to": "a",
+     "label": "Yes"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Use the machine, while its settings drift",
+   "text": "Google reports outliers after anything from seconds to months. Defects in the materials cause the worst. In 2018 it saw lifetimes change by up to ten times, sometimes within 15 minutes.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Has the chip been warmed up?",
+   "text": "In a preprint, a Fraunhofer group followed two qubits over ten cooldowns in more than a year. Their frequencies fell by about 61 MHz on average, probably because the junctions aged.",
+   "next": [
+    {
+     "to": "a",
+     "label": "No"
+    },
+    {
+     "to": "j",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Bring it up again, much as at first",
+   "text": "This is a conclusion of these notes. The Fraunhofer paper does not say it."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: designing a superconducting qubit",
+ "cards": [
+  {
+   "front": "Why can a plain inductor and capacitor not serve as a qubit?",
+   "back": "Their energy levels are equally spaced. A signal that drives the first step drives the others too, so two levels cannot be used alone.",
+   "hint": "Ideas",
+   "picture": "../visuals/02-lesson-unequal-steps.svg",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "front": "Anharmonicity",
+   "back": "The difference between the second energy step and the first. For a transmon it is negative, and roughly as large as the charging energy.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "front": "Josephson junction",
+   "back": "A thin barrier between two superconductors. In a circuit it acts as a nonlinear inductor.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "front": "Hamiltonian",
+   "back": "The function that gives a circuit's total energy. Solving it gives the allowed levels, and those give the frequencies.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "front": "What does a transmon's large capacitor gain, and what does it cost?",
+   "back": "Sensitivity to charge falls exponentially as E_J/E_C rises. The anharmonicity shrinks too, but only slowly.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "front": "The junction's E_J comes out 5% low. What happens to the example qubit?",
+   "back": "Its frequency falls by about 139 MHz, by the lesson's own calculation. The frequency error is about half the junction error, in percent.",
+   "hint": "Numbers",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "front": "Leakage",
+   "back": "The state slips to a level outside 0 and 1. A pulse that is too short can cause it, because its spectrum reaches the next step.",
+   "hint": "Words",
+   "picture": "../visuals/02-lesson-pulse-width.svg",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "front": "DRAG",
+   "back": "A second signal, a quarter-cycle out of phase and proportional to the slope of the first. In a simulation it cut the error of a 6 ns pulse by about four orders of magnitude.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/0901.0534"
+  },
+  {
+   "front": "How does a tunable coupler turn the coupling off?",
+   "back": "The path through the coupler has the opposite sign to the direct path. At one bias point the two cancel.",
+   "hint": "Ideas",
+   "picture": "../visuals/02-lesson-two-paths.svg",
+   "source": "https://arxiv.org/abs/1803.09813"
+  },
+  {
+   "front": "ZZ crosstalk",
+   "back": "One qubit's frequency depends on whether its neighbor is 0 or 1. Higher levels cause it, so a model with only two levels misses it.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2011.01261"
+  },
+  {
+   "front": "How is a transmon read without probing it directly?",
+   "back": "It shifts the frequency of a resonator coupled to it. A weak tone returns with a phase that depends on the qubit's state.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "front": "Purcell filter",
+   "back": "An impedance transformation: strong coupling to the output at the resonator's frequency, near isolation at the qubit's. It lets a resonator empty fast without draining the qubit as much.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "front": "What does a fluxonium gain over a transmon, and what does it pay?",
+   "back": "It gains an anharmonicity of several GHz and long lifetimes. It pays with weaker capacitive interaction between qubits, and with a frequency so low that heat excites it.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2304.06087"
+  },
+  {
+   "front": "Why can the error rates of a processor not simply be added?",
+   "back": "Some errors do more harm than others. Google's budget multiplies each measured error by a sensitivity before adding.",
+   "hint": "Ideas",
+   "picture": "../visuals/02-lesson-error-budget.svg",
+   "source": "https://arxiv.org/abs/2408.13687"
+  }
+ ]
+}

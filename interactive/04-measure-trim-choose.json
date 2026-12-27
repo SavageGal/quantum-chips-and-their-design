@@ -1,0 +1,135 @@
+{
+ "kind": "flow",
+ "title": "Measure, trim and choose: from a warm junction to a cold chip",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Measure every junction at room temperature",
+   "text": "A probe station reads the resistance. If it is 1% too high, the junction energy is about 1% too low and the qubit frequency about 0.5% too low.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Is a junction shorted or open?",
+   "text": "In one Fraunhofer count, a preprint, 30 of about 10,000 junctions were. The edge of the wafer was left out.",
+   "next": [
+    {
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Set the chip aside",
+   "text": "Count it, though. A yield that leaves out rejected chips looks better than the wafer was. On one Rigetti wafer, 83 of 136 chips passed screening, by the company’s account in a preprint."
+  },
+  {
+   "id": "d",
+   "title": "How does the resistance compare with its target?",
+   "text": "IBM’s target window is 0.3% of the resistance.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Too low"
+    },
+    {
+     "to": "f",
+     "label": "Too high"
+    },
+    {
+     "to": "g",
+     "label": "Inside the window"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Trim it up, then measure again",
+   "text": "IBM warms the junction with a laser. Rigetti applies alternating voltage pulses with ordinary test equipment. Nothing is cut away, unlike in a trimmed thin-film resistor. The barrier itself changes.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "The laser cannot bring it down",
+   "text": "Laser heating only raises the resistance. That is why it is made low on purpose. Keep the value and see whether the chip as a whole still fits.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Do the predicted frequencies suit the whole chip?",
+   "text": "Look at the difference between neighbors more than at each value alone. On one Berkeley wafer, 3 of 64 eight-qubit chips had suitable frequencies.",
+   "next": [
+    {
+     "to": "c",
+     "label": "No"
+    },
+    {
+     "to": "h",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Join, package and cool the chip",
+   "text": "The facing chip is part of each qubit’s capacitance. So the frequency can move after the last warm measurement.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Measure the frequencies cold",
+   "text": "On a 36-qubit processor, Rigetti reports in a preprint that they missed the design by 132 MHz on average, with a spread of 30 MHz. Resistance alone had predicted 9 ± 12 MHz.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Did all qubits move together?",
+   "text": "A shift shared by all is a different problem from a random spread.",
+   "next": [
+    {
+     "to": "k",
+     "label": "Yes"
+    },
+    {
+     "to": "l",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "The gaps between neighbors survive",
+   "text": "A small shared shift does them little harm. On Rigetti’s processor the gaps missed by only 1 MHz on average, with a spread of 32 MHz. The company blames the shared shift on the bonded chip’s capacitance and on its resistance formula."
+  },
+  {
+   "id": "l",
+   "title": "The gaps are at risk",
+   "text": "These gaps are critical for two-qubit gates. A tilted chip, for example, does not shift all qubits alike. Over 17 joined modules in a Chalmers and VTT study, the gap between the chips differed by 1.7 µm between corners on average."
+  }
+ ]
+}

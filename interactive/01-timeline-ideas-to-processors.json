@@ -1,0 +1,80 @@
+{
+ "kind": "timeline",
+ "title": "From the first proposals to designed processors, 1980 to 2025",
+ "events": [
+  {
+   "date": "1980",
+   "title": "Manin and Benioff open the subject",
+   "text": "Yuri Manin pointed out that the work of simulating many quantum particles grows exponentially for an ordinary computer. Paul Benioff treated a computation itself as a quantum process. He asked whether such a computer has to lose energy, not whether it would be faster.",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "date": "May 1981",
+   "title": "Feynman asks for a quantum simulator",
+   "text": "Richard Feynman argued that a computer that is itself quantum should imitate quantum systems. When the simulated space or time doubles, he wanted the machine to need no more than double the parts.",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "date": "1985",
+   "title": "A whole circuit behaves as a quantum object",
+   "text": "Experiments by John Clarke, Michel Devoret and John Martinis showed tunneling and then separate energy levels in a superconducting junction. A member of a group in Leiden believes that its results of 1979 came earlier, but grants that they left room for doubt. The 1985 work won the 2025 Nobel prize in physics.",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "date": "1994",
+   "title": "Shor gives a reason to build one",
+   "text": "Peter Shor presented quantum methods for factoring and for a related problem. The number of steps grows with the length of the number, but not explosively. The RSA cipher depends on factoring being hard.",
+   "source": "https://arxiv.org/abs/quant-ph/9508027"
+  },
+  {
+   "date": "1995",
+   "title": "Trapped ions as a candidate machine",
+   "text": "Ignacio Cirac and Peter Zoller proposed a computer with one trapped ion, a charged atom, for each qubit. In the same year a gate of the kind it needed was shown inside one ion. A gate between two ions followed in 1998.",
+   "source": "https://arxiv.org/abs/1904.04178"
+  },
+  {
+   "date": "1996",
+   "title": "Errors can be fought, on paper",
+   "text": "By physicist John Preskill’s account, the main doubt had been answered in theory by the end of 1996. A large machine could work if errors were rare enough and seldom struck many qubits together.",
+   "source": "https://arxiv.org/abs/2106.10522"
+  },
+  {
+   "date": "April 2000",
+   "title": "DiVincenzo’s list",
+   "text": "David DiVincenzo of IBM set out five requirements for computing hardware, and two more for communication. The list had grown out of years of talk with colleagues.",
+   "source": "https://arxiv.org/abs/quant-ph/0002077"
+  },
+  {
+   "date": "2007",
+   "title": "The transmon",
+   "text": "A large capacitor across a superconducting junction made the qubit far less sensitive to stray charge. The price was a smaller difference between its energy steps.",
+   "picture": "../visuals/01-lesson-box-to-transmon.svg",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "date": "2009",
+   "title": "Two transmons run small algorithms",
+   "text": "Yale’s chip ran two small algorithms, with time for about ten gates. The authors called it a processor because it runs whatever list of gates it is given. They noted that ion, optical and magnetic-resonance systems had got there first.",
+   "source": "https://arxiv.org/abs/0903.2030"
+  },
+  {
+   "date": "2019",
+   "title": "Google’s Sycamore, designed for named uses",
+   "text": "Google designed the chip for a contest with ordinary computers and for small, noisy applications. By its description, 54 of the 142 transmons serve as qubits. The other 88 tune the links. Its claimed lead in speed has since gone.",
+   "picture": "../visuals/01-lesson-qubits-and-couplers.svg",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "date": "2024",
+   "title": "Google’s Willow: a larger code helps",
+   "text": "In a memory test, each step up in the size of the error-correcting code divided the logical error by 2.14, by Google’s account. This test stores a state. It is not a calculation.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "date": "November 2025",
+   "title": "98 ion qubits in Quantinuum’s Helios",
+   "text": "By the company’s own figures, its earlier machine H2 started with 32 qubits in 2023, and Helios had 98. In H2, ions move between several zones on one trap, so that each gate handles only a few.",
+   "source": "https://arxiv.org/abs/2511.05465"
+  }
+ ]
+}

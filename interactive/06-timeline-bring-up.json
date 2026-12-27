@@ -1,0 +1,62 @@
+{
+ "kind": "timeline",
+ "title": "The order of bringing up a new chip. These are steps, not dates",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Tune the first amplifiers",
+   "text": "Nothing can be measured without a usable reply. So the parametric amplifiers, the first ones after the chip, are set up before anything else.",
+   "picture": "../visuals/06-lesson-signal-chain.svg",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "date": "Step 2",
+   "title": "Find the readout resonator",
+   "text": "The resonator is the small circuit through which the qubit is read. Find its frequency, then sweep the power. If the frequency shifts with power, a working qubit is attached.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 3",
+   "title": "Find the qubit, roughly",
+   "text": "Hold one tone on the resonator and sweep a second one. This gives a first, rough value for the qubit’s frequency.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 4",
+   "title": "Find the right pulse (Rabi)",
+   "text": "Send a pulse at that frequency and vary its length or height. The result shows which pulse turns 0 into 1.",
+   "picture": "../visuals/06-lesson-three-tests.svg",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 5",
+   "title": "Measure the lifetime, T1",
+   "text": "Send that pulse, wait, then read. Varying the wait shows how long the qubit holds its energy.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 6",
+   "title": "Measure the phase memory (Ramsey)",
+   "text": "Send two half pulses with a wait between them. This shows how long the qubit keeps its phase. It also gives the frequency exactly.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 7",
+   "title": "Fine-tune the one-qubit gate",
+   "text": "A gate is one small operation, made by a pulse. Correct the frequency, next the shape of the pulse, and then its height.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 8",
+   "title": "Tune the reading",
+   "text": "Choose the power and length of the readout tone, and the threshold that separates a 0 from a 1.",
+   "source": "https://arxiv.org/abs/2106.06173"
+  },
+  {
+   "date": "Step 9",
+   "title": "Tune the two-qubit gates",
+   "text": "Now the grid can work as a whole. In 2019 Google added an idea: it measured each qubit alone, with all others parked near zero frequency. From those data it chose frequencies for the whole grid, and only then tuned the gates.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  }
+ ]
+}

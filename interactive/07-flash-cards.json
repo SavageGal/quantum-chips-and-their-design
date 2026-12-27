@@ -1,0 +1,94 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: error correction as a design problem",
+ "cards": [
+  {
+   "front": "Data qubits and check qubits",
+   "back": "Data qubits together hold the protected state, the logical qubit. Check qubits repeatedly measure whether small groups of them have even or odd parity.",
+   "hint": "Words",
+   "picture": "../visuals/07-lesson-patch.svg",
+   "source": "https://arxiv.org/abs/1208.0928"
+  },
+  {
+   "front": "Cycle and syndrome",
+   "back": "A cycle is one round of all checks. The syndrome is the set of its results. The decoder, an ordinary computer, works out from it what probably went wrong.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "front": "Distance",
+   "back": "The size of a code: the smallest number of errors that can do harm without being seen.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1208.0928"
+  },
+  {
+   "front": "Threshold",
+   "back": "The physical error rate below which a larger code gives a better logical qubit. It depends on the code, the circuit and the assumed errors, so do not rank thresholds from different papers.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1208.0928"
+  },
+  {
+   "front": "Can the surface code run with three couplers for each qubit?",
+   "back": "Yes. Google ran it on a hexagonal grid by changing the pattern of checks from round to round. It reports a gain of 2.15 from distance 3 to 5.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2412.14360"
+  },
+  {
+   "front": "Gross code",
+   "back": "A code used by IBM. By IBM’s estimate it holds 12 logical qubits in 288 physical ones, where the surface code needs nearly 3,000. Each check has six couplers, two of them long.",
+   "hint": "Words",
+   "picture": "../visuals/07-lesson-reach.svg",
+   "source": "https://arxiv.org/abs/2308.07915"
+  },
+  {
+   "front": "Why does IBM want fewer junctions on a chip?",
+   "back": "Yield. If 99.95% of junctions are good, IBM expects one perfect chip in twelve with 5,000 junctions, and one in three with 2,000.",
+   "hint": "Ideas",
+   "source": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+  },
+  {
+   "front": "Repetition code with cat qubits",
+   "back": "A simple line of qubits that corrects only phase flips. It suits cat qubits, whose bit flips are far rarer. The qubit count grows with the distance, not with its square.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2409.13025"
+  },
+  {
+   "front": "Erasure qubit",
+   "back": "A qubit whose hardware flags where an error happened. In a 2022 simulation for ytterbium atoms, the threshold rose from 0.937% to 4.15%. The price is hardware that looks for the flag.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2201.03540"
+  },
+  {
+   "front": "Throughput and latency of a decoder",
+   "back": "Throughput: it must process checks as fast as they arrive. Latency: how long one answer takes. Latency matters when the next pulse depends on the answer.",
+   "hint": "Ideas",
+   "picture": "../visuals/07-lesson-backlog.svg",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "front": "Lattice surgery",
+   "back": "A two-qubit logical operation on a fixed grid. Checks in the gap between two patches are switched on, so the patches merge, and then off. It takes about d cycles.",
+   "hint": "Words",
+   "picture": "../visuals/07-lesson-surgery.svg",
+   "source": "https://arxiv.org/abs/1808.02892"
+  },
+  {
+   "front": "Magic state",
+   "back": "A state prepared separately and used up by a gate outside the easy Clifford set. It is made in its own area, the factory.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/1808.02892"
+  },
+  {
+   "front": "What fills most of the machine in the 2025 plan for breaking RSA?",
+   "back": "Memory. Storage takes about 81% of 897,864 physical qubits, by a calculation made for these notes. The plan is a preprint and a calculation, not a machine.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2505.15917"
+  },
+  {
+   "front": "Which errors does more distance alone not remove?",
+   "back": "Rare bursts of linked errors. Google saw them about once an hour, in a simpler repetition code. They set a floor near one error in ten billion cycles.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/abs/2408.13687"
+  }
+ ]
+}

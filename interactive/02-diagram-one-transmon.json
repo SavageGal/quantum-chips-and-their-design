@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "One transmon and what connects to it: a simplified schematic",
+ "picture": "../visuals/02-lesson-one-transmon.svg",
+ "parts": [
+  {
+   "x": 42.2,
+   "y": 64.3,
+   "name": "Junction pair",
+   "text": "A Josephson junction is a thin barrier between two superconductors. It acts as a nonlinear inductor and makes the energy steps unequal. Two in a loop let a magnetic field tune the frequency. Unequal junctions give a smaller tuning range and less flux noise."
+  },
+  {
+   "x": 58.9,
+   "y": 59.3,
+   "name": "Capacitor",
+   "text": "The large capacitor hides the qubit from stray charge. All the capacitance at the yellow wire counts, including the junctions and every coupling. In the worked example the total is 77.5 fF."
+  },
+  {
+   "x": 10,
+   "y": 51.4,
+   "name": "Drive line",
+   "text": "It brings the microwave pulses for one-qubit gates through a small capacitor. The coupling must be weak, or the line shortens the qubit's life. More drive power makes up for that."
+  },
+  {
+   "x": 12.2,
+   "y": 62.9,
+   "name": "Flux line",
+   "text": "It brings the magnetic field for the loop. The field changes the Josephson energy, and so the frequency. The qubit then also feels flux noise. To first order that noise vanishes at whole numbers of flux quanta. One flux quantum is h/2e."
+  },
+  {
+   "x": 45.6,
+   "y": 25.7,
+   "name": "Readout resonator",
+   "text": "The qubit's state shifts the resonator's frequency a little, one way or the other. A weak tone comes back with a phase that shows which. It is like reading a capacitive sensor by the detuning of a tank circuit."
+  },
+  {
+   "x": 68.9,
+   "y": 18.6,
+   "name": "Purcell filter",
+   "text": "It couples the resonator strongly to the output but nearly isolates the qubit's frequency. For typical values, theory predicts up to a hundredfold cut in the decay through the resonator, at the same measurement speed."
+  },
+  {
+   "x": 74.1,
+   "y": 50.7,
+   "name": "Coupler",
+   "text": "A third circuit between two qubits. The path through it has the opposite sign to the direct path, drawn dashed. At one bias point the two cancel and the coupling is off. The price is more wiring and another way in for noise."
+  }
+ ]
+}

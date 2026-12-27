@@ -1,0 +1,68 @@
+{
+ "kind": "timeline",
+ "title": "The order of the design work, in ten steps. These are steps, not dates",
+ "events": [
+  {
+   "date": "Step 1",
+   "title": "Choose the kind of qubit",
+   "text": "Each kind trades one weakness for another. A review published in 2021 calls the transmon the most widely used superconducting qubit, so this lesson designs one.",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "date": "Step 2",
+   "title": "Decide the wanted energy levels",
+   "text": "The Hamiltonian is the function that gives a circuit's total energy. Its solution gives the levels, and the levels give the frequencies. One design review puts the choice of the wanted Hamiltonian at the start of the work.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 3",
+   "title": "Draw the circuit and write its energy",
+   "text": "Draw nodes and branches, as for nodal analysis. Then write the energy of each part in charge or flux, where flux is voltage added up over time. Last, turn both into quantum operators, a step that board design never needs. It makes the levels discrete.",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "date": "Step 4",
+   "title": "Pick two energies",
+   "text": "The Josephson energy, E_J, comes from the junction's critical current. The charging energy, E_C, comes from all the capacitance at the node. Together they fix the bare qubit.",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "date": "Step 5",
+   "title": "Solve for the levels by computer",
+   "text": "Short formulas are enough for a first design. Better values need higher-order terms or a numerical solution. Open programs such as scqubits, SQcircuit and CircuitQ find the levels.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  },
+  {
+   "date": "Step 6",
+   "title": "Plan the one-qubit gates",
+   "text": "A gate is one small operation, here a shaped microwave burst. If it is too long, the qubit decays or loses phase meanwhile. If it is too short, the state leaks to a level outside 0 and 1.",
+   "picture": "../visuals/02-lesson-pulse-width.svg",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "date": "Step 7",
+   "title": "Plan the coupling between qubits",
+   "text": "A stronger coupling makes two-qubit gates faster but is harder to turn off. A tunable coupler can cancel it at one bias point. Stray capacitance belongs in this step from the start.",
+   "picture": "../visuals/02-lesson-two-paths.svg",
+   "source": "https://arxiv.org/abs/1803.09813"
+  },
+  {
+   "date": "Step 8",
+   "title": "Plan the readout and its filter",
+   "text": "The qubit is read through a resonator. One that empties fast gives a quick answer but also drains the qubit. A filter between resonator and output eases that conflict.",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "date": "Step 9",
+   "title": "Divide the error budget",
+   "text": "Start with time. If decay were the only error, 0.1% error would need a coherence about 1,000 times the gate time. Coherence is how long the qubit keeps its phase. Then split each gate's error into causes.",
+   "source": "https://arxiv.org/abs/1910.11333"
+  },
+  {
+   "date": "Step 10",
+   "title": "Hand over values with limits",
+   "text": "Layout gets a critical current, a total capacitance, couplings and a resonator linewidth, each with a limit. Every coupling capacitance has to be subtracted from the main capacitor.",
+   "source": "https://arxiv.org/abs/2411.16967"
+  }
+ ]
+}

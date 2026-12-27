@@ -1,0 +1,83 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: designing the circuit",
+ "questions": [
+  {
+   "question": "What does the Josephson junction add to an inductor and a capacitor?",
+   "choices": [
+    "Unequal energy steps",
+    "Resistance that damps the circuit",
+    "A second supply voltage"
+   ],
+   "answer": "Unequal energy steps",
+   "why": "The junction is a nonlinear inductor without dissipation. With unequal steps, a signal can address the first step alone.",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "question": "You make a transmon's capacitor larger and keep the junction. What happens?",
+   "choices": [
+    "Charge noise matters more, and the levels are easier to tell apart",
+    "Charge noise matters less, and the levels are harder to tell apart",
+    "Nothing changes except the frequency"
+   ],
+   "answer": "Charge noise matters less, and the levels are harder to tell apart",
+   "why": "The charging energy falls. Sensitivity to charge drops exponentially, and the anharmonicity shrinks slowly.",
+   "source": "https://arxiv.org/abs/cond-mat/0703002"
+  },
+  {
+   "question": "In the worked example, E_J is 5% too low. About how far does the frequency move?",
+   "choices": [
+    "Not at all",
+    "Down by about 140 MHz",
+    "Up by about 5 GHz"
+   ],
+   "answer": "Down by about 140 MHz",
+   "why": "The main term of the frequency follows the square root of E_J, so it moves by about half the error in percent. The figure is the lesson's own calculation.",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "question": "What goes wrong when a plain one-qubit pulse is too short?",
+   "choices": [
+    "The state leaks to a level outside 0 and 1",
+    "The qubit has too much time to decay",
+    "The resonator stops working"
+   ],
+   "answer": "The state leaks to a level outside 0 and 1",
+   "why": "A short pulse has a wide spectrum, which reaches the next step. Decay during the gate is the problem of a pulse that is too long.",
+   "source": "https://arxiv.org/abs/2005.12667"
+  },
+  {
+   "question": "How does a tunable coupler switch the coupling between two qubits off?",
+   "choices": [
+    "It cuts the wire between them",
+    "It warms one of the qubits",
+    "It makes two paths of opposite sign cancel"
+   ],
+   "answer": "It makes two paths of opposite sign cancel",
+   "why": "The qubits couple directly and through the coupler. At one bias point the two add up to nothing.",
+   "source": "https://arxiv.org/abs/1803.09813"
+  },
+  {
+   "question": "Why is a Purcell filter placed between the readout resonator and the output?",
+   "choices": [
+    "To let the resonator empty fast while the qubit stays nearly isolated",
+    "To make the qubit's frequency tunable",
+    "To replace the Josephson junction"
+   ],
+   "answer": "To let the resonator empty fast while the qubit stays nearly isolated",
+   "why": "Without it, a resonator that empties fast also drains the qubit.",
+   "source": "https://arxiv.org/abs/1904.06560"
+  },
+  {
+   "question": "In Google's budget, readout has nearly three times the error of a two-qubit gate. Why is its share only about a quarter as large?",
+   "choices": [
+    "Readout errors were left out of the budget",
+    "The budget weighs each error by how much harm it does",
+    "The chip is read only once a day"
+   ],
+   "answer": "The budget weighs each error by how much harm it does",
+   "why": "Each measured error is multiplied by a sensitivity: 65 for two-qubit gates and 6 for readout. These are the company's own figures for its 72-qubit chip.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  }
+ ]
+}

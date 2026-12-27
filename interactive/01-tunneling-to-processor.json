@@ -1,0 +1,128 @@
+{
+ "kind": "flow",
+ "title": "Superconducting circuits: from tunneling experiments to designed processors",
+ "steps": [
+  {
+   "id": "a",
+   "title": "The question of the 1980s",
+   "text": "A particle can tunnel, which means pass through a barrier that it could not climb. Can a whole circuit do the same, and can it have separate energy levels like an atom?",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "1985: yes, it can",
+   "text": "Experiments on Josephson junctions showed first the tunneling, then the levels. What tunneled was the junction’s phase, a quantity that belongs to the whole circuit.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "1999: a state that swings on command",
+   "text": "At NEC in Japan, a short voltage pulse made the state of a small aluminum strip swing back and forth. The swing was seen for about 2 ns. The strip is called a Cooper-pair box, and its state is the number of electron pairs on it. Drifting stray charge blurred the signal.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "2002: work at the flat point",
+   "text": "Plot the qubit’s frequency against charge, and one place has no slope. There, small charge noise has no first-order effect. A French group built such a circuit, the quantronium.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "2004: a qubit in a resonator",
+   "text": "A Yale group proposed coupling the qubit to a transmission-line resonator on the same chip. Experiments reached the strong coupling they wanted that year.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "How should charge noise be handled?",
+   "text": "Two ways are open: keep the circuit at a quiet setting, or change its values so that charge hardly matters.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Hold the bias at the flat point"
+    },
+    {
+     "to": "h",
+     "label": "Change the circuit’s values"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Better, but it needs care",
+   "text": "At the flat point a state could last microseconds in place of nanoseconds. But a large jump in charge moved the circuit away, and the bias had to be set again.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "2007: the transmon",
+   "text": "A large shunt capacitor raises the ratio of two energies, EJ/EC, to tens or hundreds. Sensitivity to charge falls exponentially. The unevenness of the levels shrinks far more gently. No charge electrode or tuning to a flat point is needed.",
+   "picture": "../visuals/01-lesson-box-to-transmon.svg",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "2008: lifetimes that a model predicts",
+   "text": "The Yale group repeatedly passed a microsecond of coherence, the time a state lasts. A model foretold the lifetimes of seven transmons, spread over a hundredfold range. A guess: this mattered as much, because what can be predicted can be designed.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "2009: a processor by function",
+   "text": "A Yale chip with two transmons ran two small algorithms. It could run whatever list of gates it was given, within a limit of about ten.",
+   "next": [
+    {
+     "to": "k"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "2014: a processor by structure",
+   "text": "A group in Santa Barbara put five cross-shaped qubits in a row, with separate arms for coupling, control and readout. Its best two-qubit gate reached 99.4% fidelity, or accuracy. The authors placed that at the threshold of one error-correcting code.",
+   "next": [
+    {
+     "to": "l"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "title": "2019: a processor from a specification",
+   "text": "Google designed Sycamore for two named uses. A two-qubit gate error of 0.3% to 0.6% would do for a contest with ordinary computers. For error correction the aim was 0.1%.",
+   "picture": "../visuals/01-lesson-qubits-and-couplers.svg"
+  }
+ ]
+}

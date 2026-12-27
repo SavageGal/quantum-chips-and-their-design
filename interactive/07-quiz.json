@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself: error correction as a design problem",
+ "questions": [
+  {
+   "question": "How many data and check qubits does a distance-3 surface code patch have in all?",
+   "choices": [
+    "9",
+    "17",
+    "97"
+   ],
+   "answer": "17",
+   "why": "It has 9 data qubits and 8 check qubits. 97 is the count for distance 7.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "question": "Why is it not enough to just meet the threshold?",
+   "choices": [
+    "The number of qubits needed climbs steeply near it",
+    "The chip can then no longer be cooled",
+    "The checks can then no longer be read"
+   ],
+   "answer": "The number of qubits needed climbs steeply near it",
+   "why": "The 2012 paper names 99.9% fidelity or better as a sensible target. Its threshold is 0.57% error for each step.",
+   "source": "https://arxiv.org/abs/1208.0928"
+  },
+  {
+   "question": "What does the gross code ask for in return for using far fewer qubits?",
+   "choices": [
+    "A warmer refrigerator",
+    "Fewer couplers for each qubit",
+    "Long couplers and more layers of wiring"
+   ],
+   "answer": "Long couplers and more layers of wiring",
+   "why": "Each inner qubit has six couplers instead of four, and two of them are long. They cannot all lie in one plane without crossing.",
+   "source": "https://arxiv.org/abs/2308.07915"
+  },
+  {
+   "question": "In a repetition code of cat qubits, what does a single bit flip in one cat qubit do?",
+   "choices": [
+    "It is corrected in the next cycle",
+    "It causes a logical error",
+    "It has no effect"
+   ],
+   "answer": "It causes a logical error",
+   "why": "The line corrects phase flips only. So bit flips must stay very rare on every qubit, through every gate and check.",
+   "source": "https://arxiv.org/abs/2409.13025"
+  },
+  {
+   "question": "A decoder needs 2 µs for each cycle, and a cycle lasts 1.1 µs. What happens?",
+   "choices": [
+    "Unread checks pile up",
+    "The cycles become shorter",
+    "The distance of the code grows"
+   ],
+   "answer": "Unread checks pile up",
+   "why": "The decoder must work at least as fast as checks arrive. A backlog can make the computation exponentially slower.",
+   "source": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "question": "What takes the place of long couplers in machines with ions or atoms?",
+   "choices": [
+    "Air bridges",
+    "Larger junctions",
+    "Moving the qubits to one another"
+   ],
+   "answer": "Moving the qubits to one another",
+   "why": "In a 2023 experiment, two blocks of atoms were interleaved and joined by one laser pulse. The costs are time and added errors.",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "question": "What did the 2026 experiment by USTC and Tsinghua show for superconducting chips?",
+   "choices": [
+    "Logical gates run, but still fail often",
+    "Logical gates are now free of errors",
+    "Logical gates are impossible on a fixed grid"
+   ],
+   "answer": "Logical gates run, but still fail often",
+   "why": "The CNOT fidelity was 0.643. The group names a logical gate that improves as the code grows as the next milestone.",
+   "source": "https://arxiv.org/abs/2607.01473"
+  },
+  {
+   "question": "As of December 2026, what is IBM’s Starling?",
+   "choices": [
+    "A machine that has run since 2024",
+    "A plan for 2029",
+    "A decoder chip on sale"
+   ],
+   "answer": "A plan for 2029",
+   "why": "IBM’s stated aim is 200 logical qubits and 100 million operations. A dated plan is not evidence.",
+   "source": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+  }
+ ]
+}

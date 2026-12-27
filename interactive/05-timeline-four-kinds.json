@@ -1,0 +1,81 @@
+{
+ "kind": "timeline",
+ "title": "Ideas, machines and disputes from 2000 to 2026. A selection, not a full history",
+ "events": [
+  {
+   "date": "2000",
+   "title": "A way to compute with light",
+   "text": "Knill, Laflamme and Milburn show that detectors, beam splitters and phase shifters can do the work, if the light comes one photon at a time and each detector result steers the optics after it. Their first gate works once in sixteen tries on average.",
+   "source": "https://arxiv.org/abs/quant-ph/0006088"
+  },
+  {
+   "date": "2000",
+   "title": "Kitaev describes the wire",
+   "text": "Alexei Kitaev describes a superconducting wire that shares one electron’s worth of state between its two ends. He notes that this protects stored data, not the gates.",
+   "source": "https://arxiv.org/abs/cond-mat/0010440"
+  },
+  {
+   "date": "2012",
+   "title": "An early sign from Delft",
+   "text": "A Delft group sees a peak in conductance at zero voltage. It supports the Majorana idea but does not settle it.",
+   "source": "https://arxiv.org/abs/1204.2792"
+  },
+  {
+   "date": "2018",
+   "title": "A stronger result, later withdrawn",
+   "text": "Nature publishes a stronger result. Its own authors later withdraw the paper. In a preprint they write that such peaks must be there, but do not prove the case.",
+   "source": "https://arxiv.org/abs/2101.11456"
+  },
+  {
+   "date": "2023",
+   "title": "Quantinuum’s H2 shares its signals",
+   "text": "The ion trap has 376 electrodes but only 268 separate signals, by the company’s figures. Twenty storage places on either side run from three signals.",
+   "source": "https://arxiv.org/abs/2305.03828"
+  },
+  {
+   "date": "2023",
+   "title": "A processor of atoms with zones",
+   "text": "The Harvard group, with the company QuEra, divides its machine into zones for storage, gates and reading. Light carries the atoms between them. Up to 280 atoms are in use.",
+   "picture": "../visuals/05-lesson-atom-zones.svg",
+   "source": "https://arxiv.org/abs/2312.03982"
+  },
+  {
+   "date": "2024",
+   "title": "PsiQuantum describes its photonic process",
+   "text": "The company reports a flow on 300 mm wafers at GlobalFoundries, with more than 20 lithography levels. It also says that useful computing needs better parts than this first version has.",
+   "source": "https://arxiv.org/abs/2404.17570"
+  },
+  {
+   "date": "2024",
+   "title": "Oxford Ionics drives gates with a current",
+   "text": "A current in the trap makes the magnetic field for the gate. The company reports 99.97% for the two-qubit gate, in one zone over 12 hours, corrected for preparation and reading errors.",
+   "picture": "../visuals/05-lesson-three-ways-in.svg",
+   "source": "https://arxiv.org/abs/2407.07694"
+  },
+  {
+   "date": "2025",
+   "title": "Quantinuum’s Helios",
+   "text": "By the company’s figures, the trap holds 98 barium ions and has eight gate zones. Its 1,228 electrodes run from 273 signals.",
+   "source": "https://arxiv.org/abs/2511.05465"
+  },
+  {
+   "date": "2025",
+   "title": "Microsoft’s paper in Nature",
+   "text": "The company reads the parity of its wire, which is whether the number of electrons is even or odd. The data fit a Majorana model well, the paper reports. It adds that calling the states topological needs more evidence than these readings.",
+   "picture": "../visuals/05-lesson-majorana-device.svg",
+   "source": "https://arxiv.org/abs/2401.09549"
+  },
+  {
+   "date": "2025",
+   "title": "Microsoft answers a critic of its test",
+   "text": "The physicist Henry Legg reports that one device no longer passes the company’s test when the range of magnetic field is narrowed, though the range still holds the region claimed to be topological. Microsoft replies that this does not shift the results beyond chance. Both papers are preprints.",
+   "source": "https://arxiv.org/abs/2504.13240"
+  },
+  {
+   "date": "June 2026",
+   "title": "The dispute reaches the pages of Nature",
+   "text": "Nature prints a critique by Legg together with Microsoft’s reply. The question is not settled.",
+   "source": "https://github.com/SavageGal/microprocessors-and-microcontrollers/blob/main/detailed/09-quantum-chips.md"
+  }
+ ]
+}

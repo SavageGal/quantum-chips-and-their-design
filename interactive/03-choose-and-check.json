@@ -1,0 +1,141 @@
+{
+ "kind": "flow",
+ "title": "Choose a simulation method, then check its answer",
+ "steps": [
+  {
+   "id": "a",
+   "title": "What do you want to take from the layout?",
+   "text": "Three methods lead from classical fields to the quantum model. They need different inputs.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Capacitances of small pieces"
+    },
+    {
+     "to": "c",
+     "label": "The modes of a whole device"
+    },
+    {
+     "to": "d",
+     "label": "The impedance at the junction"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Lumped oscillator model (LOM)",
+   "text": "Cut the device into cells and find the capacitances of each. Then join the cells as a circuit. The runs are small and quick. The limit: the method may miss effects spread along a line, and higher modes. Cut only where little couples across, or let the pieces overlap.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Energy participation (EPR)",
+   "text": "One eigenmode run finds the frequencies at which the whole device rings. Then ask what share of each mode’s inductive energy sits in each junction. A built-in check: for one junction, the shares over all modes must add up to 1. The limit: it is heavy for large systems and suits weakly nonlinear circuits best.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Black-box quantization (BBQ)",
+   "text": "Find the impedance that the junction sees over a band of frequencies. Replace it by a chain of resonant circuits, then add the junction’s curvature as a correction. The limit: it assumes weak nonlinearity and needs at least two linked simulation steps.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Set up the first mesh",
+   "text": "The mesh is the set of small cells. Start with at least three across every strip and gap. For energy participation, start with cells at the junction under a tenth of its stand-in element’s size. Use the substrate’s dielectric constant for the cold, not for room temperature. Run it, refine once and run again.",
+   "picture": "../visuals/03-lesson-mesh.svg",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Did the last refinement change the result by less than 0.05%?",
+   "text": "This limit is a working rule from one design review.",
+   "next": [
+    {
+     "to": "g",
+     "label": "No"
+    },
+    {
+     "to": "h",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Refine the mesh and run again",
+   "text": "A coarse mesh gives a wrong answer, so do not use the numbers yet.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Run at least one more pass",
+   "text": "The same review asks for this extra pass after the limit has been met.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Look for what was left out",
+   "text": "The usual faults are missing geometry, a loose mesh, the change of width in fabrication, and kinetic inductance. That last one comes from the inertia of the electron pairs. Commercial solvers do not include it unaided.",
+   "next": [
+    {
+     "to": "j"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Do the values meet the targets?",
+   "text": "Compare frequency, coupling and anharmonicity, which is the difference between a qubit’s first two energy steps.",
+   "next": [
+    {
+     "to": "k",
+     "label": "No"
+    },
+    {
+     "to": "l",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "Change the shapes",
+   "text": "Example: the junction in one published layout sees 52.4 fF, by a calculation made for these notes that treats the resonator as ground. To reach 77.5 fF it would need about 48% more capacitance in total.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "title": "Good, but it is still a simulation",
+   "text": "Test the same settings against several measured devices. One group warns that settings tuned to match one device can fail on similar ones. Agreement between two solvers is not agreement with a chip."
+  }
+ ]
+}
