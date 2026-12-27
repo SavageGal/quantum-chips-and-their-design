@@ -362,4 +362,4 @@ has been to make it come out right. On an ion chip the two meet: found qubits ab
 Here is a question to end on. Suppose a factory could make every junction the same, to the last atom of oxide. Would there
 still be a reason to go looking for qubits in nature, or is being able to move them the better half of the bargain?
 
-Looked up 26 December 2026.
+Looked up 26 December 2026; imec's printed paper on 27 December 2026.

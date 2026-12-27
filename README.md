@@ -18,11 +18,11 @@ AI agents wrote all of this for Shefalika. No outside expert has reviewed it.
 **How it was checked**
 
 - **The seven sections:** a second agent compared the claims with quotations from the sources, and read the words around those quotations in saved copies of the texts, not each paper from start to end. The faults it found were corrected, and the corrections were checked again. A few last wordings were put in as the checker had written them, and nobody checked those again.
-- **The other texts:** the quick glance and the lessons were compared with the sections, the reads with the sections they build on, and the video scripts with the reads. None of them was compared with the sources again. The corrections to the reads had a second look. Those to the quick glance, the lessons and the scripts did not.
+- **The other texts:** the quick glance and the lessons were compared with the sections, the reads with the sections they build on, and the video scripts with the reads. None of them was compared with the sources again, except one number in read 1. The corrections to the reads had a second look. Those to the quick glance, the lessons and the scripts did not.
 
 **What is weak**
 
-- **Closed sites:** many sites of publishers, companies and institutes could not be opened, among them those of Nature, NIST, Quantinuum and Google Research. Papers printed in Nature were therefore read in their arXiv versions, which can differ from the printed ones.
+- **Closed sites:** many sites of publishers, companies and institutes could not be opened, among them those of Nature, NIST, Quantinuum and Google Research. Papers printed in Nature were therefore read in their arXiv versions, which can differ from the printed ones. Two were read as printed, in Europe PMC, on December 27, 2026: the correction named below, and imec's paper on 400 qubits, for one number in read 1.
 - **Two later texts in Nature:** [Google's paper on a stored logical qubit](https://arxiv.org/abs/2408.13687), which sections 2 and 7 use a great deal, got [a correction in April 2026](https://doi.org/10.1038/s41586-026-10559-8). It changes only labels in figure 3a, and no number used here (read on December 27, 2026). A critique of Microsoft's Majorana work, printed in June 2026, is mentioned in section 5, but its text could not be read.
 - **Preprints:** † marks a paper for which no journal version was found. That rests on arXiv's own records, the reference lists of other papers and web searches, not on the journals' pages.
 - **Early history:** the original papers of Feynman, Benioff, Manin and Deutsch were not read. Section 1 reports them through later papers by John Preskill and Peter Shor.
