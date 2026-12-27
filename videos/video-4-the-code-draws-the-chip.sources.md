@@ -11,7 +11,7 @@ Each fact comes from the checked daily read with the same number, and there from
 | 4 | 1:03 | The gross code needs 288 qubits for 12 logical ones, against nearly 3,000 for the surface code at a similar distance. Each qubit has six couplers, two of them long | [IBM's estimate](https://arxiv.org/abs/2308.07915) |
 | 4 | 1:03 | A layout program used five tiers for that code, one for the qubits and four for routing | [MIT, 2025](https://arxiv.org/abs/2507.23011) |
 | 5 | 1:27 | Atoms are moved between zones. A move takes roughly 200 microseconds, without pick-up and set-down, and a gate 270 nanoseconds | [Harvard and QuEra, 2023](https://arxiv.org/abs/2312.03982) |
-| 6 | 1:50 | Two patches are merged and separated by switching checks in the gap on and off. The gap has to be filled with working qubits | [The method and its timing](https://arxiv.org/abs/1808.02892) |
+| 6 | 1:49 | Two patches are merged and separated by switching checks in the gap on and off. The gap has to be filled with working qubits | [The method and its timing](https://arxiv.org/abs/1808.02892) |
 | 7 | 2:09 | IBM reported a revised code with five connections for each qubit and not six, together with a new coupler | [IBM, November 2026](https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling) |
 | 7 | 2:09 | No answer found so far is free | A summary by the read. It rests on all the sources of this list |
 
